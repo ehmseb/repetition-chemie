@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Repetition Chemie Klasse 1 · Leitprogramm</title>
+<meta name="claude:search" content="Geführtes Leitprogramm für die selbständige Repetition der Chemie aus Klasse 1 am Gymnasium. Fünf Themen mit Lernzielen, Blitzlicht zur Selbsteinschätzung, Leseaufträgen mit Buchseiten und Skriptkapiteln, Übungen mit Lösungen und Multiple-Choice-Lernchecks mit Prozentauswertung. Schlichtes grünes Design mit Themenkarten und Lernjournal.">
+<style>
+:root{--canvas:#f7f6f0;--surface:#fff;--ink:#17211b;--muted:#52605a;--line:#dfe6e1;--brand:#176b4a;--brand-dark:#0f4e36;--mint:#e7f4ed;--selection:#bfe3d0;--hover:#f1f4f1;--warn:#c9861a;--warn-bg:#fdf3e1;--warn-ink:#8a5a0b;--lvl1:#7dbf9c;--none:#e6ebe7;--danger:#a8271f;--danger-bg:#fbeceb;--font:"IBM Plex Sans",Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5}
+::selection{background:var(--selection)}
+.wrap{max-width:960px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 48px;display:grid;gap:28px}
+.wrap>*{min-width:0}
+h1,h2,h3{margin:0;font-weight:600;overflow-wrap:break-word}
+h1{font-size:24px;line-height:1.3}h2{font-size:20px;line-height:1.35}h3{font-size:16px}
+p{margin:0}
+.lead{color:var(--muted);max-width:68ch;margin-top:8px}
+.meta{font-size:13px;color:var(--muted)}
+.help{font-size:14px;color:var(--muted)}
+a{color:var(--brand);font-weight:500}a:hover{color:var(--brand-dark)}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:2px}
+.topbar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px}
+.brand{font-weight:600;color:var(--brand);text-decoration:none;font-size:15px}
+.nav{display:flex;flex-wrap:wrap;gap:4px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:7px 14px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:6px;padding:7px 14px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn-primary:hover{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.btn-primary[aria-disabled=true]{opacity:.55;cursor:default;pointer-events:none}
+.btn-ghost{border:0;background:none;color:var(--brand);font-size:14px;font-weight:600;padding:6px 8px;border-radius:6px;text-decoration:none}
+.btn-ghost:hover{background:var(--mint)}
+.btn-ghost[aria-current=page]{background:var(--mint);color:var(--brand-dark)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.pad{padding:16px;display:grid;gap:12px}
+.notice{background:var(--mint);border-radius:8px;padding:12px 16px;font-size:15px;display:grid;gap:6px}
+.notice.warn{background:var(--warn-bg)}
+.section{display:grid;gap:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{display:grid;gap:10px;padding:16px;text-decoration:none;color:var(--ink)}
+a.card:hover{border-color:var(--brand)}
+.card .nr{font-size:13px;font-weight:600;color:var(--muted)}
+.card h3{font-size:17px}
+.bar{display:flex;height:8px;border-radius:999px;overflow:hidden;background:var(--none)}
+.bar i{display:block;height:100%;background:var(--brand)}
+.stats{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;white-space:nowrap;background:var(--none);color:var(--muted)}
+.pill.yes{background:var(--mint);color:var(--brand-dark)}
+.pill.mid{background:var(--warn-bg);color:var(--warn-ink)}
+ul.plain,ol.plain{margin:0;padding-left:20px;display:grid;gap:6px}
+.step{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:start}
+.step .n{width:28px;height:28px;border-radius:50%;background:var(--mint);color:var(--brand-dark);font-weight:600;font-size:14px;display:grid;place-items:center}
+.q{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px 12px;padding:10px 16px;border-top:1px solid var(--line);align-items:start}
+.q:first-child{border-top:0}
+.qid{font-size:13px;font-weight:600;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:none;color:var(--ink);font-size:13px;font-weight:500;padding:5px 9px;white-space:nowrap}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button:hover{background:var(--hover)}
+.seg button[aria-pressed=true][data-v=ok]{background:var(--brand);color:#fff;font-weight:600}
+.seg button[aria-pressed=true][data-v=mid]{background:var(--warn-bg);color:var(--warn-ink);font-weight:600}
+.seg button[aria-pressed=true][data-v=no]{background:var(--danger-bg);color:var(--danger);font-weight:600}
+.mark{font-size:12px;font-weight:600;border-radius:4px;padding:0 6px}
+.mark.ok{background:var(--mint);color:var(--brand-dark)}.mark.mid{background:var(--warn-bg);color:var(--warn-ink)}.mark.no{background:var(--danger-bg);color:var(--danger)}
+.portion{overflow:hidden}
+.portion-head{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}
+.read{display:flex;gap:8px;padding:12px 16px;background:var(--hover);font-size:15px;border-bottom:1px solid var(--line)}
+.chk{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;cursor:pointer}
+.chk input{width:18px;height:18px;accent-color:var(--brand)}
+.ex{border-top:1px solid var(--line);padding:12px 16px}
+.ex:first-child{border-top:0}
+.ex summary{cursor:pointer;color:var(--brand);font-weight:600;font-size:14px;margin-top:8px}
+.ex .sol{margin-top:8px;padding:10px 12px;background:var(--mint);border-radius:6px;font-size:15px}
+.mc{padding:14px 16px;border-top:1px solid var(--line);display:grid;gap:8px}
+.mc:first-child{border-top:0}
+.mc fieldset{border:0;margin:0;padding:0;display:grid;gap:6px}
+.mc legend{font-weight:500;padding:0;margin-bottom:4px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:7px 10px;border:1px solid var(--line);border-radius:6px;cursor:pointer;font-size:15px}
+.opt:hover{background:var(--hover)}
+.opt input{margin-top:4px;accent-color:var(--brand)}
+.opt.right{border-color:var(--brand);background:var(--mint)}
+.opt.wrong{border-color:var(--danger);background:var(--danger-bg)}
+.expl{font-size:14px;color:var(--muted)}
+.result{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:14px 16px;border-top:1px solid var(--line)}
+.big{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums}
+textarea{width:100%;min-height:80px;font-size:15px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 10px;resize:vertical}
+textarea:focus{border-color:var(--brand);outline:none}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.journal li{border-top:1px solid var(--line);padding:10px 16px;font-size:15px;list-style:none;display:grid;gap:2px}
+.journal{margin:0;padding:0}
+.journal li:first-child{border-top:0}
+.foot{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:grid;gap:8px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--canvas);border-radius:8px;padding:10px 16px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.18);max-width:calc(100% - 32px)}
+[hidden]{display:none!important}
+@media (max-width:640px){.q{grid-template-columns:32px minmax(0,1fr)}.q .seg{grid-column:2}}
+@media print{.topbar,.nav,.no-print{display:none!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="#start">Repetition Chemie Klasse 1</a>
+    <nav class="nav" id="nav" aria-label="Themen"></nav>
+  </div>
+  <main id="app" class="section" tabindex="-1"></main>
+  <footer class="foot">
+    <div>Dein Fortschritt wird nur in diesem Browser auf diesem Gerät gespeichert, nicht auf einem Server. Er bleibt auch über mehrere Tage erhalten. Er geht verloren, wenn du im privaten Modus arbeitest oder die Browserdaten löschst. Sichere ihn darum ab und zu als Datei (Startseite unten).</div>
+  </footer>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script>
+const THEMEN = [
+{id:"t0", nr:0, titel:"Allgemeines und Teilchenmodell", kurz:"Erkenntnisweg, Teilchenmodell, Aggregatzustände im Modell",
+ buch:"Buch S. 36–41", skript:"Skript «Einstieg – Stoffe und ihre Eigenschaften», Kap. 3 und 4",
+ ziele:["Ich kann den naturwissenschaftlichen Erkenntnisweg an einem Versuch zeigen (K1).",
+        "Ich kann mit dem Teilchenmodell Aggregatzustände und ihre Übergänge erklären und zeichnen, dabei Stoff- und Teilchenebene auseinanderhalten und sagen, wo Energie nötig ist oder frei wird (K3)."],
+ portionen:[
+  {titel:"Der naturwissenschaftliche Erkenntnisweg", lesen:"Skript Einstieg, Kap. 3 (Naturwissenschaftliches Vermutungswissen)", fragen:[1]},
+  {titel:"Das Kugelteilchenmodell", lesen:"Buch S. 36–41 und Skript Einstieg, Kap. 4 (Kugelteilchenmodell)", fragen:[2,3,4,5,6,7,8,9]}],
+ uebungen:[
+  {a:"Bringe in die richtige Reihenfolge: Hypothese, Beobachtung in der Natur, Experiment mit Beobachtung/Messung, Theorie, Fragestellung, Prognose, Bestätigung oder Widerlegung.",
+   l:"Beobachtung in der Natur → Fragestellung → Hypothese → Prognose → Experiment mit Beobachtung/Messung → Bestätigung (Verifikation) oder Widerlegung (Falsifikation) → nach vielen Bestätigungen: Theorie. Eine widerlegte Hypothese wird verworfen oder angepasst."},
+  {a:"Zeichne von Hand je ein Kästchen mit einem Stoff im festen, flüssigen und gasförmigen Zustand im Teilchenmodell.",
+   l:"Fest: Teilchen dicht und geordnet, sie schwingen nur am Platz. Flüssig: Teilchen dicht, aber ungeordnet und gegeneinander verschiebbar. Gasförmig: Teilchen weit auseinander, frei und schnell in alle Richtungen unterwegs. Zwischen den Teilchen ist immer leerer Raum."},
+  {a:"Jemand sprüht in einer Ecke des Zimmers Parfum. Nach kurzer Zeit riecht man es überall. Erkläre mit dem Teilchenmodell.",
+   l:"Die Teilchen bewegen sich ständig und ungeordnet. Dabei verteilen sich die Duftstoffteilchen zwischen den Teilchen der Luft im ganzen Raum (Diffusion). Bei höherer Temperatur geht das schneller."}],
+ check:[
+  {q:"Was befindet sich im Teilchenmodell zwischen den Teilchen?", o:["Luft","Nichts, leerer Raum","Wasser","Noch kleinere Teilchen"], r:1, e:"Zwischen den Teilchen ist leerer Raum. Luft besteht selbst aus Teilchen."},
+  {q:"Was passiert mit den Teilchen, wenn die Temperatur steigt?", o:["Sie werden grösser","Sie werden schwerer","Sie bewegen sich schneller","Es werden mehr Teilchen"], r:2, e:"Die Temperatur ist ein Mass für die Bewegung der Teilchen. Grösse und Masse ändern sich nicht."},
+  {q:"Worin unterscheiden sich die Teilchen verschiedener Stoffe im Modell?", o:["In Grösse und Masse","In der Farbe","In der Temperatur","Im Aggregatzustand"], r:0, e:"Farbe und Aggregatzustand sind Eigenschaften des Stoffes, nicht einzelner Teilchen."},
+  {q:"Welche Beschreibung passt zu einem Gas?", o:["Teilchen dicht und geordnet","Teilchen dicht, aber verschiebbar","Teilchen weit auseinander und frei beweglich","Teilchen bewegen sich nicht"], r:2, e:"Darum lassen sich Gase zusammendrücken und füllen jeden Raum aus."},
+  {q:"Warum muss man zum Sieden Wärmeenergie zuführen?", o:["Damit die Teilchen grösser werden","Damit die Anziehung zwischen den Teilchen überwunden wird","Damit Luft aus der Flüssigkeit entweicht","Damit die Teilchen zerfallen"], r:1, e:"Die Teilchen müssen sich aus dem Verband der Flüssigkeit lösen. Dafür brauchen sie Energie."},
+  {q:"Auf einem hohen Berg ist der Luftdruck tiefer. Was passiert mit der Siedetemperatur von Wasser?", o:["Sie steigt","Sie sinkt","Sie bleibt bei 100 °C","Wasser siedet dort nicht mehr"], r:1, e:"Bei tieferem Druck müssen die Teilchen weniger gegen die Gasteilchen darüber ankämpfen. Das Wasser siedet schon unter 100 °C."},
+  {q:"Welche Reihenfolge des Erkenntniswegs stimmt?", o:["Experiment → Frage → Hypothese → Prognose","Frage → Hypothese → Prognose → Experiment","Hypothese → Theorie → Frage → Experiment","Prognose → Frage → Experiment → Hypothese"], r:1, e:"Zuerst eine Frage, dann eine begründete Vermutung, daraus eine überprüfbare Vorhersage und dann das Experiment."},
+  {q:"Was geschieht mit einer Hypothese, die durch ein Experiment widerlegt wird?", o:["Sie wird zur Theorie","Sie wird verworfen oder angepasst","Das Experiment wird ignoriert","Sie gilt trotzdem"], r:1, e:"Naturwissenschaftliches Wissen ist Vermutungswissen und wird bei Widerlegung angepasst."}]},
+
+{id:"t1", nr:1, titel:"Aggregatzustände, Schmelz- und Siedepunkt, Löslichkeit, Dichte", kurz:"Stoffeigenschaften messen, Phasendiagramm, Löslichkeit, Dichte, Stoffklassen",
+ buch:"Buch S. 10–19 und Teile von S. 36–41", skript:"Skript Einstieg, Kap. 2, 4, 5 und 6",
+ ziele:["Ich kann Stoffe nach qualitativen und quantitativen Eigenschaften beschreiben, Messgrössen mit Grössenzeichen und Einheit angeben und erklären, wie man sie misst (K2).",
+        "Ich kann Temperaturen zwischen °C und K umrechnen, ein Phasendiagramm lesen und damit den Einfluss des Drucks erklären (K4).",
+        "Ich kann die Löslichkeit eines Stoffes bestimmen und berechnen, Löslichkeitskurven lesen, mit hydrophil und lipophil begründen und erklären, wie man Kristalle züchtet (K5).",
+        "Ich kann die Dichte aus Masse und Volumen berechnen und die Dichteanomalie des Wassers erklären (K6).",
+        "Ich kann Stoffe anhand ihrer Eigenschaften den Stoffklassen Salze, Metalle und flüchtige Stoffe zuordnen (K7)."],
+ portionen:[
+  {titel:"Schmelz- und Siedepunkt, Aggregatzustände", lesen:"Buch S. 10–19 und Skript Einstieg, Kap. 2 und 4", fragen:[1,2,3,4,5,6,7,8,9,10]},
+  {titel:"Phasendiagramm und Kühlschrank", lesen:"Skript Einstieg, Kap. 4 (Siedepunkt, Wärme und Druck – Phasendiagramm)", fragen:[11,12,13,14,15]},
+  {titel:"Löslichkeit", lesen:"Skript Einstieg, Kap. 5 (Die Stoffeigenschaft der Löslichkeit)", fragen:[16,17,18,19,20]},
+  {titel:"Dichte", lesen:"Skript Einstieg, Kap. 6 (Die Stoffeigenschaft der Dichte)", fragen:[21,22,23,24]},
+  {titel:"Stoffklassen", lesen:"Skript Einstieg, Ende Kap. 6 (Stoffklassen)", fragen:[25]}],
+ uebungen:[
+  {a:"Rechne um: 25 °C in K, 77 K in °C, 0 K in °C.", l:"T(K) = θ(°C) + 273. Also 25 °C = 298 K, 77 K = −196 °C, 0 K = −273 °C (absoluter Nullpunkt)."},
+  {a:"Nenne die sechs Übergänge zwischen den Aggregatzuständen.", l:"fest → flüssig: Schmelzen; flüssig → fest: Erstarren; flüssig → gasförmig: Verdampfen (Sieden); gasförmig → flüssig: Kondensieren; fest → gasförmig: Sublimieren; gasförmig → fest: Resublimieren."},
+  {a:"Skizziere von Hand, wie sich die Temperatur ändert, wenn man Eis von −20 °C gleichmässig erhitzt, bis Wasserdampf von 120 °C entsteht.", l:"Die Temperatur steigt bis 0 °C, bleibt während des Schmelzens konstant (Haltepunkt), steigt dann bis 100 °C, bleibt während des Siedens konstant und steigt danach wieder. Während der Haltepunkte wird die Energie gebraucht, um die Anziehung zwischen den Teilchen zu überwinden."},
+  {a:"Ein Würfel mit 2 cm Kantenlänge wiegt 21,6 g. Berechne seine Dichte.", l:"V = 2 cm · 2 cm · 2 cm = 8 cm³. ρ = m / V = 21,6 g / 8 cm³ = 2,7 g/cm³ (das ist Aluminium)."},
+  {a:"Die Löslichkeit von Kochsalz beträgt bei 20 °C rund 36 g/100 g Wasser. Wie viel Kochsalz löst sich in 250 g Wasser?", l:"36 g · 250 / 100 = 90 g. Gibt man mehr dazu, bleibt ein Bodensatz und die Lösung ist gesättigt."}],
+ check:[
+  {q:"Welche Einheit hat die Dichte?", o:["g/mol","g/cm³","g/100 g Wasser","°C"], r:1, e:"Dichte = Masse / Volumen, also z. B. g/cm³ (bei Gasen oft g/L)."},
+  {q:"Welche Einheit hat die Löslichkeit?", o:["g/cm³","mol/L","g/100 g Wasser","K"], r:2, e:"Die Löslichkeit gibt an, wie viel Gramm eines Stoffes sich in 100 g Lösungsmittel lösen."},
+  {q:"Was beobachtet man während des Schmelzens eines Reinstoffs?", o:["Die Temperatur steigt schneller","Die Temperatur bleibt gleich","Die Temperatur sinkt","Die Temperatur schwankt"], r:1, e:"Die zugeführte Energie wird gebraucht, um die Ordnung der Teilchen aufzulösen (Haltepunkt)."},
+  {q:"Was unterscheidet Verdunsten von Verdampfen?", o:["Verdunsten geschieht unterhalb der Siedetemperatur an der Oberfläche","Verdunsten geschieht nur bei Wasser","Verdunsten braucht keine Energie","Es gibt keinen Unterschied"], r:0, e:"Beim Verdampfen (Sieden) bilden sich überall in der Flüssigkeit Gasblasen, beim Verdunsten verlassen nur einzelne Teilchen die Oberfläche."},
+  {q:"Welche Reihenfolge nach steigender Siedetemperatur stimmt?", o:["Wasser, Kohlenstoffdioxid, Salatöl, Kochsalz, Schwefel","Kohlenstoffdioxid, Wasser, Salatöl, Schwefel, Kochsalz","Kochsalz, Schwefel, Salatöl, Wasser, Kohlenstoffdioxid","Kohlenstoffdioxid, Salatöl, Wasser, Kochsalz, Schwefel"], r:1, e:"Kohlenstoffdioxid ist bei Raumtemperatur ein Gas, Kochsalz als Salz siedet erst weit über 1000 °C."},
+  {q:"Was ist die Dichteanomalie des Wassers?", o:["Wasser hat bei 0 °C die grösste Dichte","Wasser hat bei 4 °C die grösste Dichte, Eis schwimmt","Eis ist dichter als Wasser","Wasser hat immer die Dichte 1 g/cm³"], r:1, e:"Darum frieren Seen von oben zu und am Grund bleibt Wasser von etwa 4 °C."},
+  {q:"Wie hängt die Löslichkeit von Gasen in Wasser von der Temperatur ab?", o:["Sie steigt mit der Temperatur","Sie sinkt mit steigender Temperatur","Sie hängt nicht von der Temperatur ab","Gase lösen sich nie in Wasser"], r:1, e:"Darum hat ein warmer Teich im Sommer wenig gelösten Sauerstoff. Feststoffe lösen sich dagegen meist in warmem Wasser besser."},
+  {q:"Ein Stoff ist lipophil. Was gilt?", o:["Er löst sich gut in Wasser","Er löst sich gut in Fett oder Öl","Er ist immer ein Salz","Er löst sich in nichts"], r:1, e:"Lipophil heisst fettliebend, solche Stoffe sind meist hydrophob (wassermeidend)."},
+  {q:"Was passiert am Tripelpunkt im Phasendiagramm?", o:["Der Stoff zersetzt sich","Fest, flüssig und gasförmig liegen nebeneinander vor","Es gibt keine Flüssigkeit mehr","Der Stoff ist überkritisch"], r:1, e:"Am Tripelpunkt treffen sich die drei Linien des Phasendiagramms."},
+  {q:"Welche Eigenschaften passen zu den Salzen?", o:["Tiefe Schmelztemperatur, flüchtig","Glänzend, gut verformbar, leiten Strom als Feststoff","Hart, spröde, hohe Schmelztemperatur","Weich und brennbar"], r:2, e:"Metalle sind glänzend und verformbar, flüchtige Stoffe haben tiefe Schmelz- und Siedetemperaturen."}]},
+
+{id:"t2", nr:2, titel:"Chemische Reaktion, Luft und Verbrennung, Periodensystem", kurz:"Reaktionsschema, Energie, Verbrennung, Aufbau des PSE, Hauptgruppen",
+ buch:"Buch S. 44–58 und S. 79–87", skript:"Skript Einstieg, Kap. 8 und 9",
+ ziele:["Ich kann physikalische und chemische Vorgänge unterscheiden (K10).",
+        "Ich kann ein Reaktionsschema mit Edukten und Produkten notieren, Synthese und Analyse unterscheiden und an einer Formel Element und Verbindung erkennen (K11).",
+        "Ich kann ein Energiediagramm einer exothermen oder endothermen Reaktion zeichnen und die Aktivierungsenergie darin zeigen (K12).",
+        "Ich kann das Gesetz der Massenerhaltung auf Teilchenebene erklären (K13).",
+        "Ich kann eine Verbrennung als Reaktion mit Sauerstoff beschreiben (K14).",
+        "Ich kann am PSE Gruppen, Perioden, Ordnungszahl und Atommasse ablesen und Eigenschaften der Hauptgruppen vorhersagen (K15, K16)."],
+ portionen:[
+  {titel:"Chemische Reaktion und Energie", lesen:"Buch S. 44–58 und Skript Einstieg, Kap. 8 (Chemische Reaktion)", fragen:[1,2,3,4,5,6,7,8,9,10,11]},
+  {titel:"Luft und Verbrennung", lesen:"Skript Einstieg, Kap. 8 (Verbrennungen, Brandklassen)", fragen:[12,13,14,15,16,17]},
+  {titel:"Aufbau des Periodensystems", lesen:"Buch S. 79–87 und Skript Einstieg, Kap. 9 (Das Periodensystem der Elemente)", fragen:[18,19,20,21,22,23,24,25]},
+  {titel:"Hauptgruppen: Alkalimetalle, Erdalkalimetalle, Halogene, Edelgase", lesen:"Skript Einstieg, Kap. 9", fragen:[26,27,28,29,30,31]}],
+ uebungen:[
+  {a:"Element oder Verbindung? O₂, H₂O, Fe, NaCl, S₈, CO₂", l:"Elemente: O₂, Fe, S₈ (nur eine Atomsorte). Verbindungen: H₂O, NaCl, CO₂ (mehrere Atomsorten)."},
+  {a:"Eisen und Schwefel reagieren nach kurzem Erhitzen unter Aufglühen weiter. Notiere das Reaktionsschema in Worten und benenne die Reaktionsart.", l:"Eisen + Schwefel → Eisensulfid. Es ist eine Synthese und exotherm: Nach dem Start durch die Aktivierungsenergie wird Energie frei."},
+  {a:"Zeichne von Hand das Energiediagramm einer exothermen Reaktion und markiere die Aktivierungsenergie.", l:"Die Edukte liegen höher als die Produkte. Dazwischen liegt ein «Berg»: Die Höhe vom Edukt-Niveau bis zum Gipfel ist die Aktivierungsenergie. Die Differenz zwischen Edukten und Produkten ist die frei werdende Energie."},
+  {a:"Was kannst du im PSE über Chlor ablesen?", l:"Ordnungszahl 17, Atommasse rund 35,45 u, 7. Hauptgruppe (Halogene), 3. Periode, Nichtmetall."},
+  {a:"Notiere die Reaktionsschemas in Worten: Natrium reagiert mit Chlor. Lithium reagiert mit Wasser.", l:"Natrium + Chlor → Natriumchlorid (ein Salz, Halogenid). Lithium + Wasser → Lithiumhydroxid + Wasserstoff."}],
+ check:[
+  {q:"Woran erkennt man eine chemische Reaktion?", o:["Der Aggregatzustand ändert sich","Es entstehen neue Stoffe mit neuen Eigenschaften","Der Stoff wird zerkleinert","Der Stoff löst sich auf"], r:1, e:"Schmelzen, Lösen und Zerkleinern sind physikalische Vorgänge."},
+  {q:"Wie heissen die Stoffe links im Reaktionsschema?", o:["Produkte","Edukte","Elemente","Katalysatoren"], r:1, e:"Edukte reagieren zu Produkten."},
+  {q:"Wie nennt man eine Reaktion, bei der ständig Energie zugeführt werden muss?", o:["Exotherm","Endotherm","Synthese","Oxidation"], r:1, e:"Bei einer exothermen Reaktion wird Energie frei."},
+  {q:"Was sagt das Gesetz der Massenerhaltung auf Teilchenebene?", o:["Atome werden bei der Reaktion zerstört","Atome werden nur neu gruppiert, ihre Zahl bleibt gleich","Die Produkte sind immer leichter","Es entstehen neue Atome"], r:1, e:"Weil keine Atome verschwinden oder entstehen, ist die Masse der Edukte gleich der Masse der Produkte."},
+  {q:"Welches Gas macht etwa drei Viertel der Luft aus?", o:["Sauerstoff","Kohlenstoffdioxid","Stickstoff","Argon"], r:2, e:"Luft enthält rund 78 % Stickstoff und 21 % Sauerstoff."},
+  {q:"Was entsteht bei der vollständigen Verbrennung von Kohlenwasserstoffen?", o:["Kohlenstoffdioxid und Wasser","Nur Wasser","Kohlenstoff und Wasserstoff","Stickstoff und Sauerstoff"], r:0, e:"Kohlenstoff und Wasserstoff reagieren mit Sauerstoff zu ihren Oxiden: CO₂ und H₂O."},
+  {q:"Wonach sind die Elemente im PSE der Reihe nach angeordnet?", o:["Nach dem Alphabet","Nach steigender Ordnungszahl (Protonenzahl)","Nach der Entdeckung","Nach der Dichte"], r:1, e:"Die Ordnungszahl Z entspricht der Zahl der Protonen im Kern."},
+  {q:"Warum ist die Atommasse im PSE oft eine Kommazahl?", o:["Weil man ungenau gemessen hat","Weil sie ein Mittelwert aus den Isotopen eines Elements ist","Weil Elektronen sehr leicht sind","Weil sie gerundet wird"], r:1, e:"Chlor besteht z. B. aus ³⁵Cl und ³⁷Cl, darum 35,45 u."},
+  {q:"Wie ändert sich die Reaktivität der Alkalimetalle von oben nach unten?", o:["Sie nimmt ab","Sie nimmt zu","Sie bleibt gleich","Sie ist null"], r:1, e:"Kalium reagiert heftiger mit Wasser als Lithium. Darum werden Alkalimetalle unter Öl aufbewahrt."},
+  {q:"Wie heissen die Salze aus einem Metall und einem Element der 7. Hauptgruppe?", o:["Oxide","Sulfide","Halogenide","Hydroxide"], r:2, e:"Die 7. Hauptgruppe sind die Halogene, also Halogenide, z. B. Natriumchlorid."}]},
+
+{id:"t3", nr:3, titel:"Stöchiometrie", kurz:"Grundgesetze, Gasgesetze, Atommassen, Reaktionsgleichungen, Stoffmenge",
+ buch:"Buch S. 59–78", skript:"Skript «Stöchiometrie und Formelsprache», Kap. 2 bis 7",
+ ziele:["Ich kann die Grundgesetze chemischer Reaktionen (Lavoisier, Proust, Dalton) auf Stoff- und Teilchenebene erklären (K62).",
+        "Ich kann relative und absolute Atommassen unterscheiden, u in g umrechnen und erklären, wie ein Massenspektrometer Atommassen sichtbar macht (K63).",
+        "Ich kann Reaktionsgleichungen aufstellen und ausgleichen (K19).",
+        "Ich kann Verhältnisformel und Molekülformel unterscheiden (K20).",
+        "Ich kann zwischen Masse, Stoffmenge, Teilchenzahl und Gasvolumen umrechnen und damit Reaktionen berechnen (K21, K22).",
+        "Ich kann die Gasgesetze und den Satz von Avogadro auf Teilchenebene erklären (K23)."],
+ portionen:[
+  {titel:"Grundgesetze und Daltons Atommodell", lesen:"Skript Stöchiometrie, Kap. 2 (Gesetzmässigkeiten chemischer Reaktionen)", fragen:[1,2,3,4]},
+  {titel:"Gasgesetze und Satz von Avogadro", lesen:"Skript Stöchiometrie, Kap. 3", fragen:[5,6,7]},
+  {titel:"Relative und absolute Atommassen", lesen:"Skript Stöchiometrie, Kap. 3 und 4 (Grösse und absolute Masse von Atomen)", fragen:[8,9,10,11]},
+  {titel:"Zählen durch Wiegen, Formeln und Reaktionsgleichungen", lesen:"Skript Stöchiometrie, Kap. 5 (Zählen durch Wiegen)", fragen:[12,13,14,15]},
+  {titel:"Stoffmenge, Molmasse und Molvolumen", lesen:"Skript Stöchiometrie, Kap. 6 und 7", fragen:[16,17,18]}],
+ uebungen:[
+  {a:"Gleiche aus: Al + S → Al₂S₃ · H₂ + O₂ → H₂O · CH₄ + O₂ → CO₂ + H₂O", l:"2 Al + 3 S → Al₂S₃ · 2 H₂ + O₂ → 2 H₂O · CH₄ + 2 O₂ → CO₂ + 2 H₂O"},
+  {a:"Berechne die Molmassen von H₂O, CO₂ und NaCl (H 1, C 12, O 16, Na 23, Cl 35,5).", l:"M(H₂O) = 2 · 1 + 16 = 18 g/mol. M(CO₂) = 12 + 2 · 16 = 44 g/mol. M(NaCl) = 23 + 35,5 = 58,5 g/mol."},
+  {a:"Wie gross ist die Stoffmenge von 36 g Wasser, und wie viele Moleküle sind das?", l:"n = m / M = 36 g / 18 g/mol = 2 mol. N = 2 · 6,02 · 10²³ = 1,2 · 10²⁴ Moleküle."},
+  {a:"Welches Volumen haben 0,5 mol eines Gases bei Raumbedingungen (Vm = 24 L/mol)?", l:"V = n · Vm = 0,5 mol · 24 L/mol = 12 L. Das gilt für jedes Gas."},
+  {a:"Wie viel Gramm Wasser entstehen aus 4 g Wasserstoff? (2 H₂ + O₂ → 2 H₂O)", l:"n(H₂) = 4 g / 2 g/mol = 2 mol. Laut Gleichung entstehen gleich viele mol Wasser, also 2 mol. m = 2 mol · 18 g/mol = 36 g."},
+  {a:"1 u = 1,66 · 10⁻²⁴ g. Wie schwer ist ein Kohlenstoffatom (12 u) in Gramm?", l:"12 · 1,66 · 10⁻²⁴ g = 1,99 · 10⁻²³ g."}],
+ check:[
+  {q:"Was sagt das Gesetz der konstanten Massenverhältnisse?", o:["Die Masse bleibt bei einer Reaktion gleich","Eine Verbindung enthält ihre Elemente immer im gleichen Massenverhältnis","Gase reagieren in ganzzahligen Volumenverhältnissen","Alle Atome sind gleich schwer"], r:1, e:"Wasser enthält z. B. immer 1 g Wasserstoff auf 8 g Sauerstoff."},
+  {q:"Was sagt der Satz von Avogadro?", o:["Gleiche Massen von Gasen enthalten gleich viele Teilchen","Gleiche Volumina von Gasen enthalten bei gleichem Druck und gleicher Temperatur gleich viele Teilchen","Gase dehnen sich beim Erwärmen aus","1 mol wiegt 1 g"], r:1, e:"Darum ist das Molvolumen für alle Gase gleich gross."},
+  {q:"Was passiert mit dem Volumen eines Gases bei konstantem Druck, wenn die Temperatur steigt?", o:["Es wird kleiner","Es bleibt gleich","Es wird grösser","Es wird null"], r:2, e:"V ~ T: Die schnelleren Teilchen brauchen mehr Platz."},
+  {q:"Wie viele Teilchen enthält 1 mol eines Stoffes?", o:["6,02 · 10²³","1,66 · 10⁻²⁴","24","12"], r:0, e:"Das ist die Avogadro-Zahl. 1,66 · 10⁻²⁴ g ist die Masse von 1 u."},
+  {q:"Wie gross ist die Molmasse von CO₂? (C 12, O 16)", o:["28 g/mol","44 g/mol","32 g/mol","22 g/mol"], r:1, e:"12 + 2 · 16 = 44 g/mol."},
+  {q:"Welche Reaktionsgleichung ist richtig ausgeglichen?", o:["H₂ + O₂ → H₂O","2 H₂ + O₂ → 2 H₂O","H₂ + 2 O₂ → 2 H₂O","2 H₂ + 2 O₂ → H₂O"], r:1, e:"Links und rechts je 4 H-Atome und 2 O-Atome."},
+  {q:"Wie gross ist das Molvolumen eines Gases bei Raumbedingungen ungefähr?", o:["1 L/mol","12 L/mol","24 L/mol","100 L/mol"], r:2, e:"Bei Raumbedingungen rund 24 L/mol, bei 0 °C rund 22,4 L/mol."},
+  {q:"Wasserstoffperoxid hat die Molekülformel H₂O₂. Wie lautet die Verhältnisformel?", o:["H₂O₂","HO","H₂O","H₄O₄"], r:1, e:"Die Verhältnisformel gibt das kleinste ganzzahlige Atomzahlverhältnis an."},
+  {q:"Was macht ein Massenspektrometer?", o:["Es misst die Temperatur von Atomen","Es trennt geladene Teilchen nach ihrer Masse und macht so Isotope sichtbar","Es zählt Moleküle unter dem Mikroskop","Es wiegt Stoffportionen auf einer Waage"], r:1, e:"Leichte Ionen werden im Magnetfeld stärker abgelenkt als schwere."},
+  {q:"Wie schwer ist ein Wasserstoffatom ungefähr?", o:["1 g","1 u, also rund 1,66 · 10⁻²⁴ g","6,02 · 10²³ g","18 u"], r:1, e:"1 u ist ungefähr die Masse eines Protons bzw. eines Wasserstoffatoms."}]},
+
+{id:"t4", nr:4, titel:"Atombau, Schalenmodell und Aufbau des PSE", kurz:"Atommodelle, Atomkern, Isotope, Ionen, Schalenmodell, Blöcke",
+ buch:"Buch S. 87–104", skript:"Skript Einstieg, Schlussteil (Elektron, Thomson, Rutherford) und Leitprogramm «Atombau, Schalenmodell und das PSE»",
+ ziele:["Ich kann den Aufbau eines Atoms aus Protonen, Neutronen und Elektronen beschreiben, Isotope mit Nukleonenzahl schreiben und erklären, warum Atommassen nicht ganzzahlig sind (K17).",
+        "Ich kann die Atommodelle von Dalton, Thomson und Rutherford vergleichen und mit dem Streuversuch begründen, warum ein Atom einen winzigen, positiven Kern hat (K61).",
+        "Ich kann mit dem Schalenmodell die Elektronenverteilung eines Hauptgruppenelements angeben und die Valenzelektronen aus dem PSE ablesen (K24).",
+        "Ich kann mit der Edelgasregel die Ladung von Ionen vorhersagen (K26)."],
+ portionen:[
+  {titel:"Das Atom und die Atommodelle", lesen:"Buch S. 87–104 und Skript Einstieg, Schlussteil (Das Elektron, Rosinenkuchenmodell, Streuversuch)", fragen:[1,2,3,4,5]},
+  {titel:"Atomkern und Isotope", lesen:"Skript Einstieg, Schlussteil (Atomkern), Leitprogramm Atombau (Vorbereitende Überlegungen)", fragen:[6,7,8,9,10,11]},
+  {titel:"Ionen, Wertigkeit und Edelgasregel", lesen:"Leitprogramm Atombau, Abschnitt «Kochsalz»", fragen:[12,13,14,15]},
+  {titel:"Schalenmodell und Aufbau des PSE", lesen:"Leitprogramm Atombau, Abschnitt «Das Schalenmodell und der Aufbau des PSE»", fragen:[16,17,18,19,20,21,22]}],
+ uebungen:[
+  {a:"Wie viele Protonen, Neutronen und Elektronen hat ein Natrium-Atom ²³Na (Z = 11)?", l:"11 Protonen, 23 − 11 = 12 Neutronen, 11 Elektronen."},
+  {a:"Notiere das Zeichen für Tritium, das Wasserstoff-Isotop mit zwei Neutronen.", l:"³₁H: Nukleonenzahl 3 oben, Kernladungszahl 1 unten. Der Kern hat 1 Proton und 2 Neutronen."},
+  {a:"Zeichne von Hand das Schalenmodell von Magnesium (Z = 12) und Chlor (Z = 17). Wie viele Valenzelektronen haben sie?", l:"Magnesium: 2, 8, 2, also 2 Valenzelektronen (2. Hauptgruppe). Chlor: 2, 8, 7, also 7 Valenzelektronen (7. Hauptgruppe)."},
+  {a:"Welche Ionen bilden Na, Mg, Al, O und Cl? Wie lauten die Formeln von Magnesiumchlorid und Aluminiumoxid?", l:"Na⁺, Mg²⁺, Al³⁺, O²⁻, Cl⁻ (jeweils Elektronenzahl des nächsten Edelgases). Magnesiumchlorid: MgCl₂. Aluminiumoxid: Al₂O₃."},
+  {a:"Schreibe die Elektronenkonfiguration von Natrium mit Unterschalen.", l:"1s² 2s² 2p⁶ 3s¹. Das eine 3s-Elektron ist das Valenzelektron, Natrium steht im s-Block."}],
+ check:[
+  {q:"Was zeigte Rutherfords Streuversuch?", o:["Atome sind massive Kugeln","Das Atom ist fast leer und hat einen winzigen, positiv geladenen Kern","Elektronen sind im Atom gleichmässig verteilt wie Rosinen","Atome lassen sich nicht teilen"], r:1, e:"Die meisten α-Teilchen flogen durch die Goldfolie, wenige wurden stark abgelenkt."},
+  {q:"Welches Teilchen ist im Rosinenkuchenmodell von Thomson neu?", o:["Das Proton","Das Neutron","Das Elektron","Der Atomkern"], r:2, e:"Thomson hatte das Elektron (e⁻) entdeckt."},
+  {q:"Was gibt die Kernladungszahl Z an?", o:["Die Zahl der Neutronen","Die Zahl der Protonen, gleich der Ordnungszahl","Die Zahl der Nukleonen","Die Atommasse"], r:1, e:"Die Nukleonenzahl A ist die Summe aus Protonen und Neutronen."},
+  {q:"Was sind α-Teilchen?", o:["Elektronen","Heliumkerne aus 2 Protonen und 2 Neutronen","Wasserstoffatome","Neutronen"], r:1, e:"Darum sind sie 4-mal so schwer wie ein Wasserstoffkern, aber nur doppelt so hoch geladen."},
+  {q:"Wodurch unterscheiden sich Isotope eines Elements?", o:["Durch die Zahl der Protonen","Durch die Zahl der Neutronen","Durch die Zahl der Elektronen","Durch die Farbe"], r:1, e:"Die Protonenzahl bestimmt das Element und bleibt gleich."},
+  {q:"Wie viele Elektronen passen höchstens in die 1., 2. und 3. Schale?", o:["2, 8, 18","2, 8, 8","8, 8, 8","1, 2, 3"], r:0, e:"Maximal 2n² Elektronen pro Schale."},
+  {q:"Wie viele Valenzelektronen hat ein Element der 6. Hauptgruppe?", o:["2","6","8","16"], r:1, e:"Bei Hauptgruppenelementen entspricht die Hauptgruppennummer der Zahl der Valenzelektronen."},
+  {q:"Welches Ion bildet Sauerstoff nach der Edelgasregel?", o:["O⁺","O²⁺","O²⁻","O⁻"], r:2, e:"Sauerstoff nimmt 2 Elektronen auf und erreicht so die Elektronenzahl von Neon."},
+  {q:"Wie heissen die Blöcke des PSE?", o:["a, b, c, d","s, p, d, f","K, L, M, N","I bis VIII"], r:1, e:"Sie sind nach der Unterschale benannt, die gerade aufgefüllt wird. K, L, M, N sind die Namen der Schalen."},
+  {q:"Was besagt die Oktettregel?", o:["Atome haben immer 8 Elektronen","Atome und Ionen mit 8 Valenzelektronen sind besonders stabil","Jedes Atom hat 8 Schalen","Moleküle bestehen aus 8 Atomen"], r:1, e:"Beim Helium sind es 2 Elektronen (Duett)."}]}
+];
+
+const FRAGEN = [["Was ist naturwissenschaftliches Vermutungswissen? Bringe die Begriffe in die richtige Reihenfolge: Experiment Beobachtung/ Messung, Hypothese/ Vermutung, Frage(stellung), Theorie, Bestätigung (Verifikation) oder Widerlegung (Falsifikation), Beobachtung in der Natur/ Umwelt, Prognose", "Was machen die Teilchen, aus denen man sich alle Stoffe aufgebaut vorstellt, die ganze Zeit?", "Was hat es zwischen den Teilchen?", "Wie unterscheiden sich Teilchen verschiedener Stoffe im Modell?", "Welchen Einfluss hat die Temperatur auf die Bewegung der Teilchen?", "Wie unterscheiden sich die drei Aggregatzustände im Teilchenmodell und welche Eigenschaften der Aggregatzustände lassen sich damit erklären?", "Wieso braucht es zum Sieden eine hohe Temperatur bzw. wieso muss Wärmeenergie aufgewendet werden?", "Wieso hängt der Siedepunkt vom Druck ab? Wie stellt man sich dies im Teilchenmodell vor?", "Welche physikalischen Vorgänge können mit der Bewegung der Teilchen erklärt werden?"], ["Nenne die Einheit von Schmelz-/Siedepunkt.", "Wie nennt man diese Grössen noch?", "Welche anderen Einheiten für die Temperatur gibt es?", "Wie niedrig kann der Schmelzpunkt eines Stoffes liegen und wie hoch in etwa der Siedepunkt?", "Nenne die Fachbegriffe für die sechs Vorgänge, welche die Veränderung der Aggregatzustände bezeichnen.", "Was beobachtet man, wenn man die Temperatur eines Stoffes vor, während und nach dem Schmelzen misst?", "Was ist der Unterschied zwischen Verdunsten und Verdampfen?", "Ordne die folgenden Stoffe nach ihrer Siedetemperatur von niedrig nach hoch: Wasser, Kohlenstoffdioxid, Schwefel, Kochsalz, Salatöl", "Ist der Siedepunkt eines Stoffes überall gleich? Wovon hängt der Siedepunkt ab?", "Was ist Verdunstungskälte und was Expansionskälte?", "Wie sind die Achsen eines Phasendiagramms beschriftet?", "Welche Flächen gibt es im Phasendiagramm und durch welche Linien (Kurven) sind sie voneinander getrennt?", "Fällt dir ein Stoff ein, der sublimieren kann? In welchem Bereich des Druckes liegt der Tripelpunkt (T) bei einem solchen Stoff?", "Was passiert mit einem Stoff, wenn er über den kritischen Punkt (K) hinaus erhitzt wird?", "Wie funktioniert ein Kühlschrank?", "Nenne die Einheit der Löslichkeit.", "Was ist eine gesättigte Lösung und wie nennt man den unlöslichen Rest auf dem Boden des Gefässes einer gesättigten Lösung?", "Wie hängt die Löslichkeit mit der Temperatur zusammen?", "Warum sind manche Stoffe in manchen Lösungsmitteln unlöslich (Stichworte: hydrophil, hydrophob, lipophil, lipophob, wasserliebend, fettliebend)?", "Wie kann man Kristalle züchten?", "Nenne die Einheit der Dichte.", "Welche Grössen müssen bestimmt werden, um die Dichte berechnen zu können?", "In welchem Bereich liegt die Dichte von Gasen? Wie ist die Dichte von Wasser? Wie hoch liegt die Dichte von Feststoffen maximal?", "Was ist die Dichteanomalie von Wasser?", "Wie unterscheiden sich die drei Stoffklassen (Salze, Metalle, flüchtige Stoffe) voneinander bezüglich der drei besprochenen Stoffeigenschaften (Schmelz- und Siedepunkt, Löslichkeit, Dichte)?"], ["Was unterscheidet eine chemische Reaktion von einem physikalischen Vorgang?", "Erkläre den Unterschied zwischen den beiden Gruppen von Reinstoffen (Element und Verbindung).", "Woran erkennt man bei einer chemischen Formel, ob es sich bei dem Stoff um ein Element oder eine Verbindung handelt?", "Was unterscheidet ein Reaktionsschema von einer Reaktionsgleichung?", "Wie nennt man die Stoffe, die im Reaktionsschema auf der linken Seite stehen?", "Was entsteht bei der Analyse einer Verbindung?", "Was ist eine Synthesereaktion?", "Wie nennt man eine chemische Reaktion, bei der ständig Energie hinzugefügt werden muss?", "Wie nennt man die Energie, die jeder chemischen Reaktion zum Starten hinzugefügt werden muss?", "Hat ein Stoff, der im Energiediagramm (kannst du ein Energiediagramm zeichnen? Tipp: Es hat nur eine Achse und Energieniveaus/ Energieebenen) oben steht einen hohen oder niedrigen Energiegehalt?", "Was sagt das Massenerhaltungsgesetz aus? Erkläre es auch auf Teilchenebene.", "Welche Gase sind im Gasgemisch Luft enthalten? Welches Gas macht ca. dreiviertel der Luft aus?", "Wie nennt man die Gruppe von Verbindungen, die bei Verbrennungsreaktionen entstehen?", "Welchen Namen hat Dihydrogenoxid noch?", "Stoffe welcher Stoffklasse sind in Asche enthalten?", "Welche Stoffe entstehen bei der Verbrennung von Kohlenwasserstoffen?", "Welche Brandklassen gibt es?", "Welche Stoffklasse macht den Grossteil aller Elemente des PSE aus?", "Nach welchen Kriterien sind die Elemente im PSE der Reihe nach angeordnet?", "Wie nennt man Spalten und Zeilen des PSE?", "Kennst du die Namen aller Nichtmetalle?", "Welche Nichtmetalle sind bei Raumtemperatur fest?", "Wie nennt man die beiden Kennzahlen, die zusätzlich zum Elementsymbol im PSE stehen? Was sagen sie aus? Was unterscheidet die Atommasse von der sogenannten Nukleonenzahl?", "Warum ist die Atommasse oft eine Kommazahl?", "Was ist ein Isotop und wodurch unterscheiden sich verschiedene Isotope eines Elements?", "Warum heissen die Gase in der achten Hauptgruppe Edelgase? Was meint das Wort „edel“?", "Wie heissen die Hauptgruppen eins und zwei? Wie ändern sich Schmelzpunkt und Reaktivität von oben nach unten?", "Welche Stoffeigenschaft der Alkalimetalle ist überraschend? Wie werden sie aufbewahrt? Wie reagieren sie mit Wasser?", "Nichtmetalle reagieren mit Metallen. Wie heissen die gebildeten Stoffe der Reaktion von Metallen mit den Elementen der siebten Hauptgruppe?", "Wie ändern sich Siedetemperatur und Dichte der Nichtmetalle der siebten Hauptgruppe (der Halogene) von unten nach oben?", "Womit, ausser mit Metallen, können die Halogene noch reagieren?"], ["Wie lautet das Gesetz der Massenerhaltung? Überlege dir eine Beispielreaktion.", "Wie lautet das Gesetz der konstanten Massenverhältnisse? Überlege dir eine Beispielreaktion.", "Was sind Erze und was ist das Spezielle an manchen Paaren von Erzen im Bezug auf das Gesetz der konstanten Massenverhältnisse?", "Erkläre das Atommodell von John Dalton. Wie unterscheidet es sich vom einfachen Teilchenmodell.", "Wie lauten die Gasgesetze? Formuliere Sätze: Je höher… bei konstantem …, desto höher oder tiefer … und erkläre die Proportionalitäten (z.B. T ~ V).", "Wie lassen sich die drei Gasgesetze mit dem Teilchenmodell kombinieren. Erkläre die Proportionalität (Teilchenzahl)", "Wie lautet der Satz von Avogadro?", "Was sind relative Atommassen im Vergleich zu absoluten Atommassen und in welchen Einheiten werden sie angegeben?", "Welcher Faktor wird zur Umrechnung von Gramm (g) in unit (u) genutzt?", "Wie schwer ist ein Wasserstoffatom?", "Erkläre die Funktion eines Massenspektrometers und den Ablauf einer Messung damit.", "Wie kann man die Anzahl von Teilchen bestimmen, wenn man weiss, wie schwer eine Stoffportion ist und wie schwer ein einzelnes Teilchen?", "Was unterscheidet Formeleinheiten von Verhältnisformeln und wie unterscheiden sich Molekülformeln von Verhältnisformeln?", "Wie kommt man vom Massenverhältnis einer Reaktion zum Teilchenverhältnis?", "Erkläre den Ablauf des Schreibens einer Reaktionsgleichung.", "Wie viele Teilchen sind in der Stoffmenge von n = 1mol eines Stoffes enthalten?", "Was ist die Molmasse, welche Einheit hat sie und wie kann man sie ganz einfach ablesen bzw. berechnen?", "Was ist das Molvolumen und warum ist es für alle Gase gleich gross, aber abhängig von Temperatur T und Druck p? Wie gross ist das Molvolumen? Welchen Zahlenwert kann man sich merken?"], ["Was ist ein Atom?", "Welche Stoffe bestehen nur aus einer Atomsorte?", "Was passiert mit den Atomen bei chemischen Reaktionen?", "Welches Elementarteilchen ist neu Bestandteil des Rosinenkuchen-Modells (Joseph Thomson)? Welches Zeichen nutzt man für dieses Teilchen?", "Was entdeckte Sir Ernest Rutherford mit seinem Streuversuch?", "Woraus besteht der Atomkern eines Wasserstoff-Atoms? Welches Zeichen benutzt man für dieses Teilchen?", "Was besagt die Kernladungszahl Z? Wie heisst sie noch?", "Woraus bestehen Atomkerne? Wie nennt man diese Elementarteilchen zusammen gefasst? Wie nennt man die Zahl A?", "Welches Zeichen benutzt man für das dritte Elementarteilchen?", "Was sind α-Teilchen? Wieso sind sie 4-mal so schwer wie Wasserstoffatomkerne, aber nur doppelt so hoch geladen?", "Notiere ein Zeichen für das Wasserstoff-Isotop Tritium.", "Aus welchen Teilchen bestehen Salze?", "Nenne mögliche Elektronenzahlen von natürlich vorkommenden Ionen?", "Was ist die Wertigkeit?", "Wie lautet die Edelgasregel?", "Was besagt das Bohr’sche Postulat?", "Wie viele Elektronen passen in die möglichen Schalen, in denen sich die Elektronen um einen Atomkern aufhalten können?", "Was sind die Valenzelektronen und wieviele hat ein Atom?", "Welche Unterschalen gibt es? Welche Hauptschale hat wieviele und welche Unterschalen und wieviele Elektronen passen in die Unterschalen?", "Zeichne bzw. erkläre, wie man die Atome der Elemente im Schalenmodell aufzeichnet.", "Wie heissen die Blöcke, aus denen das PSE aufgebaut ist?", "Was besagt die Oktettregel?"]];
+const GYMIMATE_URL = ""; // Link zum Lernassistenten, kommt im Februar
+const KEY = "rep-chemie-k1-v1";
+let S = load();
+function load(){try{return Object.assign({blitz:{},done:{},ex:{},check:{},produkt:{},refl:{},journal:[]},JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){return {blitz:{},done:{},ex:{},check:{},produkt:{},refl:{},journal:[]}}}
+let storageOk=true;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){storageOk=false;toast("Speichern im Browser ist nicht möglich. Sichere deinen Fortschritt als Datei.")}}
+const $=id=>document.getElementById(id);
+function el(tag,attrs,...kids){const e=document.createElement(tag);if(attrs)for(const[k,v]of Object.entries(attrs)){if(k==="class")e.className=v;else if(k==="text")e.textContent=v;else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);else if(v!==false&&v!=null)e.setAttribute(k,v===true?"":v)}for(const k of kids.flat()){if(k==null||k===false)continue;e.append(k instanceof Node?k:document.createTextNode(String(k)))}return e}
+function toast(t){const x=$("toast");x.textContent=t;x.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>x.hidden=true,2600)}
+const sub=(o,k)=>(o[k]=o[k]||{});
+function stats(t){const qs=FRAGEN[t.nr].length;const b=S.blitz[t.id]||{};const ok=Object.values(b).filter(v=>v==="ok").length;const marked=Object.keys(b).length;const d=S.done[t.id]||{};const done=t.portionen.filter((_,i)=>d[i]).length;const c=S.check[t.id];return{qs,ok,marked,done,parts:t.portionen.length,best:c?c.best:null,last:c?c.last:null}}
+function pillFor(p){if(p==null)return el("span",{class:"pill",text:"Lerncheck offen"});return el("span",{class:"pill "+(p>=80?"yes":"mid"),text:"Lerncheck "+p+" %"})}
+function gmButton(){return GYMIMATE_URL?el("a",{class:"btn-primary",href:GYMIMATE_URL,target:"_blank",rel:"noopener"},"Lernassistent auf GymiMate öffnen"):el("a",{class:"btn-primary","aria-disabled":"true",href:"#"},"Lernassistent (Link folgt)")}
+
+function renderNav(route){const n=$("nav");n.replaceChildren(el("a",{class:"btn-ghost",href:"#start","aria-current":route==="start"?"page":false},"Start"),...THEMEN.map(t=>el("a",{class:"btn-ghost",href:"#"+t.id,"aria-current":route===t.id?"page":false},"Thema "+t.nr)),el("a",{class:"btn-ghost",href:"#checks","aria-current":route==="checks"?"page":false},"Lernchecks"))}
+
+function renderStart(){
+  const app=$("app");app.replaceChildren();
+  app.append(el("header",null,el("h1",null,"Repetition: Das Wichtigste aus Klasse 1"),
+    el("p",{class:"lead"},"Dieses Leitprogramm ist Weg B, der geführte Weg. Es führt dich durch fünf Themen. Du liest dazu die angegebenen Buchseiten und dein altes Skript, löst Übungen mit Lösungen und prüfst dich am Schluss mit einem Lerncheck. Ziel ist, dass du alle Fragen aus dem SOL-Dokument ohne Unterlagen beantworten kannst.")));
+  if(!storageOk)app.append(el("div",{class:"notice warn"},"Dein Browser erlaubt kein Speichern. Sichere deinen Fortschritt am Ende jeder Lektion als Datei."));
+  app.append(el("div",{class:"notice"},
+    el("strong",null,"So arbeitest du"),
+    el("ul",{class:"plain"},
+      el("li",null,"Du wählst für jedes Thema selbst: geführt mit dieser Seite oder klassisch nur mit dem SOL-Dokument. Du darfst jederzeit wechseln."),
+      el("li",null,"Lektion 2 bis 5 beginnen ohne gemeinsamen Start. Schreib zu Beginn unten ins Lernjournal, was du heute schaffen willst."),
+      el("li",null,"Du darfst im Klassenzimmer, in der Mensa oder bei den Billardtischen arbeiten, aber nicht in der Oase."),
+      el("li",null,"In Lektion 6 schreibst du den Kurztest. Du darfst einen Spick benutzen: eine einzige A4-Seite für alle Themen zusammen."))));
+  const g=el("div",{class:"grid"});
+  for(const t of THEMEN){const s=stats(t);const pct=Math.round(100*s.done/s.parts);
+    g.append(el("a",{class:"panel card",href:"#"+t.id},el("span",{class:"nr"},"Thema "+t.nr),el("h3",null,t.titel),el("p",{class:"help"},t.kurz),
+      el("div",{class:"bar",role:"img","aria-label":"Leseportionen erledigt: "+s.done+" von "+s.parts},el("i",{style:"width:"+pct+"%"})),
+      el("div",{class:"stats"},el("span",null,s.done+" von "+s.parts+" Leseportionen"),el("span",null,s.ok+" von "+s.qs+" Fragen ✓"),S.produkt[t.id]?el("span",null,"Produkt fertig"):null),
+      el("div",null,pillFor(s.best))))}
+  app.append(el("section",{class:"section"},el("h2",null,"Themen"),g));
+  // Lernjournal
+  const ziel=el("textarea",{id:"j-ziel","aria-label":"Mein Ziel für diese Lektion",placeholder:"Mein Ziel für diese Lektion, z. B. Thema 3, Portion 1 und 2 lesen"});
+  const stand=el("textarea",{id:"j-stand","aria-label":"Was ich jetzt kann und was noch nicht",placeholder:"Am Schluss: Was kann ich jetzt, was noch nicht?"});
+  const list=el("ul",{class:"journal"});
+  S.journal.slice().reverse().forEach(j=>list.append(el("li",null,el("span",{class:"meta",text:j.d}),j.ziel?el("span",null,el("strong",null,"Ziel: "),j.ziel):null,j.stand?el("span",null,el("strong",null,"Stand: "),j.stand):null)));
+  app.append(el("section",{class:"section"},el("h2",null,"Lernjournal"),
+    el("div",{class:"panel pad"},ziel,stand,el("div",{class:"row"},el("button",{class:"btn-primary",onclick:()=>{const z=ziel.value.trim(),st=stand.value.trim();if(!z&&!st)return;S.journal.push({d:new Date().toLocaleString("de-CH",{dateStyle:"medium",timeStyle:"short"}),ziel:z,stand:st});save();render();toast("Eintrag gespeichert")}},"Eintrag speichern"))),
+    S.journal.length?el("div",{class:"panel"},list):null));
+  // Sicherung
+  const file=el("input",{type:"file",accept:"application/json,.json",hidden:true,onchange:e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{const o=JSON.parse(t);if(typeof o!=="object"||!o||!("blitz" in o))throw 0;S=Object.assign(load(),o);save();render();toast("Fortschritt geladen")}).catch(()=>toast("Diese Datei passt nicht."))}});
+  app.append(el("section",{class:"section"},el("h2",null,"Fortschritt sichern"),
+    el("div",{class:"panel pad"},el("p",{class:"help"},"Speichere deinen Fortschritt als Datei, z. B. in deinem OneDrive. So kannst du ihn auf einem anderen Gerät oder nach dem Löschen der Browserdaten wieder laden."),
+      el("div",{class:"row"},el("button",{class:"btn",onclick:()=>{const b=new Blob([JSON.stringify(S,null,1)],{type:"application/json"});const a=el("a",{href:URL.createObjectURL(b),download:"repetition-chemie-fortschritt.json"});document.body.append(a);a.click();a.remove()}},"Als Datei sichern"),
+        el("button",{class:"btn",onclick:()=>file.click()},"Aus Datei laden"),file))));
+}
+
+function blitzSeg(t,n){const b=sub(S.blitz,t.id);const seg=el("div",{class:"seg",role:"group","aria-label":"Frage "+t.nr+"."+n+" einschätzen"});
+  [["ok","✓ weiss ich"],["mid","? unsicher"],["no","✗ keine Ahnung"]].forEach(([v,l])=>seg.append(el("button",{type:"button","data-v":v,"aria-pressed":b[n]===v?"true":"false",onclick:e=>{if(b[n]===v)delete b[n];else b[n]=v;save();seg.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",b[n]===x.dataset.v?"true":"false"));}},l)));return seg}
+function markFor(t,n){const v=(S.blitz[t.id]||{})[n];if(!v)return null;return el("span",{class:"mark "+v,text:{ok:"✓",mid:"?",no:"✗"}[v]})}
+
+function renderTopic(t){
+  const app=$("app");app.replaceChildren();const s=stats(t);
+  app.append(el("header",null,el("span",{class:"meta"},"Thema "+t.nr),el("h1",null,t.titel),el("p",{class:"lead"},"Lesestoff: "+t.buch+" · "+t.skript)));
+  // 1 Lernziele
+  app.append(stepSec(1,"Lernziele",el("div",{class:"panel pad"},el("ul",{class:"plain"},t.ziele.map(z=>el("li",null,z))),el("p",{class:"help"},"Dieselben Kompetenzen findest du in deinem Kompetenzraster."))));
+  // 2 Blitzlicht
+  const ql=el("div",{class:"panel"});FRAGEN[t.nr].forEach((q,i)=>ql.append(el("div",{class:"q"},el("span",{class:"qid"},t.nr+"."+(i+1)),el("span",null,q),blitzSeg(t,i+1))));
+  app.append(stepSec(2,"Blitzlicht ohne Unterlagen",el("p",{class:"help"},"Beantworte jede Frage zuerst im Kopf, ohne Buch, Skript oder KI. Markiere ehrlich, wie gut du sie kannst. So siehst du, welche Leseportionen du gründlich lesen musst."),ql));
+  // 3 Leseportionen
+  const parts=el("div",{class:"section"});const d=sub(S.done,t.id);
+  t.portionen.forEach((p,i)=>{const cb=el("input",{type:"checkbox",checked:!!d[i],onchange:e=>{d[i]=e.target.checked;save()}});
+    const qs=el("div");p.fragen.forEach(n=>qs.append(el("div",{class:"q"},el("span",{class:"qid"},t.nr+"."+n),el("span",null,FRAGEN[t.nr][n-1]),el("span",null,markFor(t,n)))));
+    parts.append(el("div",{class:"panel portion"},el("div",{class:"portion-head"},el("h3",null,(i+1)+". "+p.titel),el("label",{class:"chk"},cb,"erledigt")),
+      el("div",{class:"read"},el("span",{"aria-hidden":"true"},"📖"),el("span",null,el("strong",null,"Lies: "),p.lesen)),qs))});
+  app.append(stepSec(3,"Leseportionen",el("p",{class:"help"},"Lies pro Portion die angegebenen Stellen und notiere die Antworten auf die Fragen in Stichworten von Hand. Fragen, die du mit ✓ markiert hast, prüfst du nur kurz."),parts));
+  // 4 Übungen
+  const ex=el("div",{class:"panel"});const ed=sub(S.ex,t.id);
+  t.uebungen.forEach((u,i)=>{const det=el("details",null,el("summary",null,"Lösung zeigen"),el("div",{class:"sol"},u.l));
+det.addEventListener("toggle",()=>{if(det.open){ed[i]=true;save()}});ex.append(el("div",{class:"ex"},el("p",null,el("strong",null,"Übung "+(i+1)+": "),u.a),det))});
+  app.append(stepSec(4,"Übungen mit Lösungen",el("p",{class:"help"},"Löse jede Übung zuerst selbst auf Papier. Öffne die Lösung erst danach."),ex));
+  // 5 Lernassistent
+  app.append(stepSec(5,"Etwas ist unklar?",el("div",{class:"panel pad"},
+    el("p",null,"Lies zuerst nochmals nach oder frag jemanden aus der Klasse. Bleibt es unklar, frag den Lernassistenten auf GymiMate. Er kennt die Buchseiten und die Skripte."),
+    el("p",{class:"help"},"Schreib ihm zuerst deine eigene Antwort, z. B.: «Meine Antwort auf Frage "+t.nr+".2 lautet: … Was stimmt, was fehlt? Gib mir nicht die ganze Lösung.»"),
+    el("div",null,gmButton()))));
+  // 6 Produkt
+  const pc=el("input",{type:"checkbox",checked:!!S.produkt[t.id],onchange:e=>{S.produkt[t.id]=e.target.checked;save()}});
+  app.append(stepSec(6,"Dein Produkt",el("div",{class:"panel pad"},el("p",null,"Erstelle zum Thema eine Zusammenfassung, eine Concept-Map oder einen Spick. Daraus wählst du am Schluss das Wichtigste für deinen Spick zum Kurztest aus: eine einzige A4-Seite für alle Themen zusammen."),el("label",{class:"chk"},pc,"Mein Produkt zu Thema "+t.nr+" ist fertig"))));
+  // 7 Lerncheck
+  app.append(stepSec(7,"Lerncheck",el("p",{class:"help"},"Bearbeite den Lerncheck ohne Skript und ohne KI. Nur so zeigt er dir, was du wirklich kannst. Er zählt nicht für die Note."),checkPanel(t)));
+  // 8 Reflexion
+  const ta=el("textarea",{"aria-label":"Reflexion",placeholder:"Wie gut kam ich mit dem geführten Weg zurecht? Brauche ich beim nächsten Thema mehr oder weniger Führung?"});ta.value=S.refl[t.id]||"";ta.addEventListener("input",()=>{S.refl[t.id]=ta.value;save()});
+  app.append(stepSec(8,"Kurz nachdenken",el("div",{class:"panel pad"},ta,el("p",{class:"help"},"Wird automatisch gespeichert."))));
+  const i=THEMEN.indexOf(t);app.append(el("div",{class:"row"},i>0?el("a",{class:"btn",href:"#"+THEMEN[i-1].id},"← Thema "+THEMEN[i-1].nr):null,i<THEMEN.length-1?el("a",{class:"btn",href:"#"+THEMEN[i+1].id},"Thema "+THEMEN[i+1].nr+" →"):el("a",{class:"btn",href:"#start"},"Zur Startseite")));
+}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[a[i],a[k]]=[a[k],a[i]]}return a}
+function stepSec(n,title,...kids){return el("section",{class:"section"},el("div",{class:"step"},el("span",{class:"n"},n),el("h2",null,title)),...kids)}
+
+function checkPanel(t){
+  const box=el("div",{class:"panel"});const form=el("form",{onsubmit:e=>{e.preventDefault();evaluate()}});
+  t.check.forEach((c,i)=>{const fs=el("fieldset",null,el("legend",null,(i+1)+". "+c.q));shuffle(c.o.map((_,j)=>j)).forEach(j=>fs.append(el("label",{class:"opt","data-j":j},el("input",{type:"radio",name:t.id+"-q"+i,value:j}),el("span",null,c.o[j]))));form.append(el("div",{class:"mc"},fs,el("p",{class:"expl",hidden:true},c.e)))});
+  const res=el("div",{class:"result"},el("button",{class:"btn-primary",type:"submit"},"Auswerten"),el("span",{class:"help"},S.check[t.id]?"Bestes Ergebnis bisher: "+S.check[t.id].best+" %":"Noch nicht bearbeitet"));
+  form.append(res);box.append(form);
+  function evaluate(){let right=0,open=0;
+    t.check.forEach((c,i)=>{const sel=form.querySelector('input[name="'+t.id+"-q"+i+'"]:checked');if(!sel)open++;const mc=form.querySelectorAll(".mc")[i];
+      mc.querySelectorAll(".opt").forEach(lab=>{const j=+lab.dataset.j;lab.classList.toggle("right",j===c.r);lab.classList.toggle("wrong",!!sel&&+sel.value===j&&j!==c.r);lab.querySelector("input").disabled=true});
+      mc.querySelector(".expl").hidden=false;if(sel&&+sel.value===c.r)right++});
+    const pct=Math.round(100*right/t.check.length);const prev=S.check[t.id];S.check[t.id]={last:pct,best:Math.max(pct,prev?prev.best:0),d:new Date().toISOString().slice(0,10)};save();
+    const tip=pct>=80?"Sehr gut. Schau dir die falschen Antworten trotzdem nochmals an.":pct>=50?"Ein guter Teil sitzt. Lies die Portionen zu den falschen Antworten nochmals nach.":"Hier fehlt noch einiges. Lies die Portionen nochmals, löse die Übungen und hol dir Hilfe.";
+    res.replaceChildren(el("span",{class:"big"},pct+" %"),el("span",null,right+" von "+t.check.length+" richtig"+(open?" ("+open+" nicht beantwortet)":"")+". "+tip),el("button",{class:"btn",type:"button",onclick:()=>{box.replaceWith(checkPanel(t))}},"Nochmals versuchen"));
+    res.scrollIntoView({behavior:"smooth",block:"center"})}
+  return box}
+
+function renderChecks(){
+  const app=$("app");app.replaceChildren();
+  app.append(el("header",null,el("h1",null,"Lernchecks"),el("p",{class:"lead"},"Die Lernchecks stehen allen offen, auch wenn du klassisch mit dem SOL-Dokument arbeitest. Bearbeite sie ohne Skript und ohne KI. Sie zählen nicht für die Note und sind eine gute Vorbereitung auf den Kurztest.")));
+  THEMEN.forEach(t=>app.append(el("section",{class:"section"},el("div",{class:"row",style:"justify-content:space-between"},el("h2",null,"Thema "+t.nr+": "+t.titel),pillFor(S.check[t.id]?S.check[t.id].best:null)),checkPanel(t))));
+}
+
+function render(){const r=(location.hash.replace(/^#\/?/,"")||"start");const t=THEMEN.find(x=>x.id===r);renderNav(t?t.id:r);if(t)renderTopic(t);else if(r==="checks")renderChecks();else renderStart();}
+window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0);$("app").focus({preventScroll:true})});
+render();
+</script>
+</body>
+</html>

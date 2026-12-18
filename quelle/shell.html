@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Repetition Chemie Klasse 1 · Leitprogramm</title>
+<meta name="claude:search" content="Geführtes Leitprogramm für die selbständige Repetition der Chemie aus Klasse 1 am Gymnasium. Fünf Themen mit Lernzielen, Blitzlicht zur Selbsteinschätzung, Leseaufträgen mit Buchseiten und Skriptkapiteln, Übungen mit Lösungen und Multiple-Choice-Lernchecks mit Prozentauswertung. Schlichtes grünes Design mit Themenkarten und Lernjournal.">
+<style>
+:root{--canvas:#f7f6f0;--surface:#fff;--ink:#17211b;--muted:#52605a;--line:#dfe6e1;--brand:#176b4a;--brand-dark:#0f4e36;--mint:#e7f4ed;--selection:#bfe3d0;--hover:#f1f4f1;--warn:#c9861a;--warn-bg:#fdf3e1;--warn-ink:#8a5a0b;--lvl1:#7dbf9c;--none:#e6ebe7;--danger:#a8271f;--danger-bg:#fbeceb;--font:"IBM Plex Sans",Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5}
+::selection{background:var(--selection)}
+.wrap{max-width:960px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 48px;display:grid;gap:28px}
+.wrap>*{min-width:0}
+h1,h2,h3{margin:0;font-weight:600;overflow-wrap:break-word}
+h1{font-size:24px;line-height:1.3}h2{font-size:20px;line-height:1.35}h3{font-size:16px}
+p{margin:0}
+.lead{color:var(--muted);max-width:68ch;margin-top:8px}
+.meta{font-size:13px;color:var(--muted)}
+.help{font-size:14px;color:var(--muted)}
+a{color:var(--brand);font-weight:500}a:hover{color:var(--brand-dark)}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:2px}
+.topbar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px}
+.brand{font-weight:600;color:var(--brand);text-decoration:none;font-size:15px}
+.nav{display:flex;flex-wrap:wrap;gap:4px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:7px 14px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:6px;padding:7px 14px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn-primary:hover{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.btn-primary[aria-disabled=true]{opacity:.55;cursor:default;pointer-events:none}
+.btn-ghost{border:0;background:none;color:var(--brand);font-size:14px;font-weight:600;padding:6px 8px;border-radius:6px;text-decoration:none}
+.btn-ghost:hover{background:var(--mint)}
+.btn-ghost[aria-current=page]{background:var(--mint);color:var(--brand-dark)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.pad{padding:16px;display:grid;gap:12px}
+.notice{background:var(--mint);border-radius:8px;padding:12px 16px;font-size:15px;display:grid;gap:6px}
+.notice.warn{background:var(--warn-bg)}
+.section{display:grid;gap:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{display:grid;gap:10px;padding:16px;text-decoration:none;color:var(--ink)}
+a.card:hover{border-color:var(--brand)}
+.card .nr{font-size:13px;font-weight:600;color:var(--muted)}
+.card h3{font-size:17px}
+.bar{display:flex;height:8px;border-radius:999px;overflow:hidden;background:var(--none)}
+.bar i{display:block;height:100%;background:var(--brand)}
+.stats{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;white-space:nowrap;background:var(--none);color:var(--muted)}
+.pill.yes{background:var(--mint);color:var(--brand-dark)}
+.pill.mid{background:var(--warn-bg);color:var(--warn-ink)}
+ul.plain,ol.plain{margin:0;padding-left:20px;display:grid;gap:6px}
+.step{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:start}
+.step .n{width:28px;height:28px;border-radius:50%;background:var(--mint);color:var(--brand-dark);font-weight:600;font-size:14px;display:grid;place-items:center}
+.q{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px 12px;padding:10px 16px;border-top:1px solid var(--line);align-items:start}
+.q:first-child{border-top:0}
+.qid{font-size:13px;font-weight:600;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:none;color:var(--ink);font-size:13px;font-weight:500;padding:5px 9px;white-space:nowrap}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button:hover{background:var(--hover)}
+.seg button[aria-pressed=true][data-v=ok]{background:var(--brand);color:#fff;font-weight:600}
+.seg button[aria-pressed=true][data-v=mid]{background:var(--warn-bg);color:var(--warn-ink);font-weight:600}
+.seg button[aria-pressed=true][data-v=no]{background:var(--danger-bg);color:var(--danger);font-weight:600}
+.mark{font-size:12px;font-weight:600;border-radius:4px;padding:0 6px}
+.mark.ok{background:var(--mint);color:var(--brand-dark)}.mark.mid{background:var(--warn-bg);color:var(--warn-ink)}.mark.no{background:var(--danger-bg);color:var(--danger)}
+.portion{overflow:hidden}
+.portion-head{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}
+.read{display:flex;gap:8px;padding:12px 16px;background:var(--hover);font-size:15px;border-bottom:1px solid var(--line)}
+.chk{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;cursor:pointer}
+.chk input{width:18px;height:18px;accent-color:var(--brand)}
+.ex{border-top:1px solid var(--line);padding:12px 16px}
+.ex:first-child{border-top:0}
+.ex summary{cursor:pointer;color:var(--brand);font-weight:600;font-size:14px;margin-top:8px}
+.ex .sol{margin-top:8px;padding:10px 12px;background:var(--mint);border-radius:6px;font-size:15px}
+.mc{padding:14px 16px;border-top:1px solid var(--line);display:grid;gap:8px}
+.mc:first-child{border-top:0}
+.mc fieldset{border:0;margin:0;padding:0;display:grid;gap:6px}
+.mc legend{font-weight:500;padding:0;margin-bottom:4px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:7px 10px;border:1px solid var(--line);border-radius:6px;cursor:pointer;font-size:15px}
+.opt:hover{background:var(--hover)}
+.opt input{margin-top:4px;accent-color:var(--brand)}
+.opt.right{border-color:var(--brand);background:var(--mint)}
+.opt.wrong{border-color:var(--danger);background:var(--danger-bg)}
+.expl{font-size:14px;color:var(--muted)}
+.result{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:14px 16px;border-top:1px solid var(--line)}
+.big{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums}
+textarea{width:100%;min-height:80px;font-size:15px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 10px;resize:vertical}
+textarea:focus{border-color:var(--brand);outline:none}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.journal li{border-top:1px solid var(--line);padding:10px 16px;font-size:15px;list-style:none;display:grid;gap:2px}
+.journal{margin:0;padding:0}
+.journal li:first-child{border-top:0}
+.foot{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:grid;gap:8px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--canvas);border-radius:8px;padding:10px 16px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.18);max-width:calc(100% - 32px)}
+[hidden]{display:none!important}
+@media (max-width:640px){.q{grid-template-columns:32px minmax(0,1fr)}.q .seg{grid-column:2}}
+@media print{.topbar,.nav,.no-print{display:none!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="#start">Repetition Chemie Klasse 1</a>
+    <nav class="nav" id="nav" aria-label="Themen"></nav>
+  </div>
+  <main id="app" class="section" tabindex="-1"></main>
+  <footer class="foot">
+    <div>Dein Fortschritt wird nur in diesem Browser auf diesem Gerät gespeichert, nicht auf einem Server. Er bleibt auch über mehrere Tage erhalten. Er geht verloren, wenn du im privaten Modus arbeitest oder die Browserdaten löschst. Sichere ihn darum ab und zu als Datei (Startseite unten).</div>
+  </footer>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script>
+/*CONTENT*/
+const FRAGEN = /*FRAGEN*/;
+const GYMIMATE_URL = ""; // Link zum Lernassistenten, kommt im Februar
+const KEY = "rep-chemie-k1-v1";
+let S = load();
+function load(){try{return Object.assign({blitz:{},done:{},ex:{},check:{},produkt:{},refl:{},journal:[]},JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){return {blitz:{},done:{},ex:{},check:{},produkt:{},refl:{},journal:[]}}}
+let storageOk=true;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){storageOk=false;toast("Speichern im Browser ist nicht möglich. Sichere deinen Fortschritt als Datei.")}}
+const $=id=>document.getElementById(id);
+function el(tag,attrs,...kids){const e=document.createElement(tag);if(attrs)for(const[k,v]of Object.entries(attrs)){if(k==="class")e.className=v;else if(k==="text")e.textContent=v;else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);else if(v!==false&&v!=null)e.setAttribute(k,v===true?"":v)}for(const k of kids.flat()){if(k==null||k===false)continue;e.append(k instanceof Node?k:document.createTextNode(String(k)))}return e}
+function toast(t){const x=$("toast");x.textContent=t;x.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>x.hidden=true,2600)}
+const sub=(o,k)=>(o[k]=o[k]||{});
+function stats(t){const qs=FRAGEN[t.nr].length;const b=S.blitz[t.id]||{};const ok=Object.values(b).filter(v=>v==="ok").length;const marked=Object.keys(b).length;const d=S.done[t.id]||{};const done=t.portionen.filter((_,i)=>d[i]).length;const c=S.check[t.id];return{qs,ok,marked,done,parts:t.portionen.length,best:c?c.best:null,last:c?c.last:null}}
+function pillFor(p){if(p==null)return el("span",{class:"pill",text:"Lerncheck offen"});return el("span",{class:"pill "+(p>=80?"yes":"mid"),text:"Lerncheck "+p+" %"})}
+function gmButton(){return GYMIMATE_URL?el("a",{class:"btn-primary",href:GYMIMATE_URL,target:"_blank",rel:"noopener"},"Lernassistent auf GymiMate öffnen"):el("a",{class:"btn-primary","aria-disabled":"true",href:"#"},"Lernassistent (Link folgt)")}
+
+function renderNav(route){const n=$("nav");n.replaceChildren(el("a",{class:"btn-ghost",href:"#start","aria-current":route==="start"?"page":false},"Start"),...THEMEN.map(t=>el("a",{class:"btn-ghost",href:"#"+t.id,"aria-current":route===t.id?"page":false},"Thema "+t.nr)),el("a",{class:"btn-ghost",href:"#checks","aria-current":route==="checks"?"page":false},"Lernchecks"))}
+
+function renderStart(){
+  const app=$("app");app.replaceChildren();
+  app.append(el("header",null,el("h1",null,"Repetition: Das Wichtigste aus Klasse 1"),
+    el("p",{class:"lead"},"Dieses Leitprogramm ist Weg B, der geführte Weg. Es führt dich durch fünf Themen. Du liest dazu die angegebenen Buchseiten und dein altes Skript, löst Übungen mit Lösungen und prüfst dich am Schluss mit einem Lerncheck. Ziel ist, dass du alle Fragen aus dem SOL-Dokument ohne Unterlagen beantworten kannst.")));
+  if(!storageOk)app.append(el("div",{class:"notice warn"},"Dein Browser erlaubt kein Speichern. Sichere deinen Fortschritt am Ende jeder Lektion als Datei."));
+  app.append(el("div",{class:"notice"},
+    el("strong",null,"So arbeitest du"),
+    el("ul",{class:"plain"},
+      el("li",null,"Du wählst für jedes Thema selbst: geführt mit dieser Seite oder klassisch nur mit dem SOL-Dokument. Du darfst jederzeit wechseln."),
+      el("li",null,"Lektion 2 bis 5 beginnen ohne gemeinsamen Start. Schreib zu Beginn unten ins Lernjournal, was du heute schaffen willst."),
+      el("li",null,"Du darfst im Klassenzimmer, in der Mensa oder bei den Billardtischen arbeiten, aber nicht in der Oase."),
+      el("li",null,"In Lektion 6 schreibst du den Kurztest. Du darfst einen Spick benutzen: eine einzige A4-Seite für alle Themen zusammen."))));
+  const g=el("div",{class:"grid"});
+  for(const t of THEMEN){const s=stats(t);const pct=Math.round(100*s.done/s.parts);
+    g.append(el("a",{class:"panel card",href:"#"+t.id},el("span",{class:"nr"},"Thema "+t.nr),el("h3",null,t.titel),el("p",{class:"help"},t.kurz),
+      el("div",{class:"bar",role:"img","aria-label":"Leseportionen erledigt: "+s.done+" von "+s.parts},el("i",{style:"width:"+pct+"%"})),
+      el("div",{class:"stats"},el("span",null,s.done+" von "+s.parts+" Leseportionen"),el("span",null,s.ok+" von "+s.qs+" Fragen ✓"),S.produkt[t.id]?el("span",null,"Produkt fertig"):null),
+      el("div",null,pillFor(s.best))))}
+  app.append(el("section",{class:"section"},el("h2",null,"Themen"),g));
+  // Lernjournal
+  const ziel=el("textarea",{id:"j-ziel","aria-label":"Mein Ziel für diese Lektion",placeholder:"Mein Ziel für diese Lektion, z. B. Thema 3, Portion 1 und 2 lesen"});
+  const stand=el("textarea",{id:"j-stand","aria-label":"Was ich jetzt kann und was noch nicht",placeholder:"Am Schluss: Was kann ich jetzt, was noch nicht?"});
+  const list=el("ul",{class:"journal"});
+  S.journal.slice().reverse().forEach(j=>list.append(el("li",null,el("span",{class:"meta",text:j.d}),j.ziel?el("span",null,el("strong",null,"Ziel: "),j.ziel):null,j.stand?el("span",null,el("strong",null,"Stand: "),j.stand):null)));
+  app.append(el("section",{class:"section"},el("h2",null,"Lernjournal"),
+    el("div",{class:"panel pad"},ziel,stand,el("div",{class:"row"},el("button",{class:"btn-primary",onclick:()=>{const z=ziel.value.trim(),st=stand.value.trim();if(!z&&!st)return;S.journal.push({d:new Date().toLocaleString("de-CH",{dateStyle:"medium",timeStyle:"short"}),ziel:z,stand:st});save();render();toast("Eintrag gespeichert")}},"Eintrag speichern"))),
+    S.journal.length?el("div",{class:"panel"},list):null));
+  // Sicherung
+  const file=el("input",{type:"file",accept:"application/json,.json",hidden:true,onchange:e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{const o=JSON.parse(t);if(typeof o!=="object"||!o||!("blitz" in o))throw 0;S=Object.assign(load(),o);save();render();toast("Fortschritt geladen")}).catch(()=>toast("Diese Datei passt nicht."))}});
+  app.append(el("section",{class:"section"},el("h2",null,"Fortschritt sichern"),
+    el("div",{class:"panel pad"},el("p",{class:"help"},"Speichere deinen Fortschritt als Datei, z. B. in deinem OneDrive. So kannst du ihn auf einem anderen Gerät oder nach dem Löschen der Browserdaten wieder laden."),
+      el("div",{class:"row"},el("button",{class:"btn",onclick:()=>{const b=new Blob([JSON.stringify(S,null,1)],{type:"application/json"});const a=el("a",{href:URL.createObjectURL(b),download:"repetition-chemie-fortschritt.json"});document.body.append(a);a.click();a.remove()}},"Als Datei sichern"),
+        el("button",{class:"btn",onclick:()=>file.click()},"Aus Datei laden"),file))));
+}
+
+function blitzSeg(t,n){const b=sub(S.blitz,t.id);const seg=el("div",{class:"seg",role:"group","aria-label":"Frage "+t.nr+"."+n+" einschätzen"});
+  [["ok","✓ weiss ich"],["mid","? unsicher"],["no","✗ keine Ahnung"]].forEach(([v,l])=>seg.append(el("button",{type:"button","data-v":v,"aria-pressed":b[n]===v?"true":"false",onclick:e=>{if(b[n]===v)delete b[n];else b[n]=v;save();seg.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",b[n]===x.dataset.v?"true":"false"));}},l)));return seg}
+function markFor(t,n){const v=(S.blitz[t.id]||{})[n];if(!v)return null;return el("span",{class:"mark "+v,text:{ok:"✓",mid:"?",no:"✗"}[v]})}
+
+function renderTopic(t){
+  const app=$("app");app.replaceChildren();const s=stats(t);
+  app.append(el("header",null,el("span",{class:"meta"},"Thema "+t.nr),el("h1",null,t.titel),el("p",{class:"lead"},"Lesestoff: "+t.buch+" · "+t.skript)));
+  // 1 Lernziele
+  app.append(stepSec(1,"Lernziele",el("div",{class:"panel pad"},el("ul",{class:"plain"},t.ziele.map(z=>el("li",null,z))),el("p",{class:"help"},"Dieselben Kompetenzen findest du in deinem Kompetenzraster."))));
+  // 2 Blitzlicht
+  const ql=el("div",{class:"panel"});FRAGEN[t.nr].forEach((q,i)=>ql.append(el("div",{class:"q"},el("span",{class:"qid"},t.nr+"."+(i+1)),el("span",null,q),blitzSeg(t,i+1))));
+  app.append(stepSec(2,"Blitzlicht ohne Unterlagen",el("p",{class:"help"},"Beantworte jede Frage zuerst im Kopf, ohne Buch, Skript oder KI. Markiere ehrlich, wie gut du sie kannst. So siehst du, welche Leseportionen du gründlich lesen musst."),ql));
+  // 3 Leseportionen
+  const parts=el("div",{class:"section"});const d=sub(S.done,t.id);
+  t.portionen.forEach((p,i)=>{const cb=el("input",{type:"checkbox",checked:!!d[i],onchange:e=>{d[i]=e.target.checked;save()}});
+    const qs=el("div");p.fragen.forEach(n=>qs.append(el("div",{class:"q"},el("span",{class:"qid"},t.nr+"."+n),el("span",null,FRAGEN[t.nr][n-1]),el("span",null,markFor(t,n)))));
+    parts.append(el("div",{class:"panel portion"},el("div",{class:"portion-head"},el("h3",null,(i+1)+". "+p.titel),el("label",{class:"chk"},cb,"erledigt")),
+      el("div",{class:"read"},el("span",{"aria-hidden":"true"},"📖"),el("span",null,el("strong",null,"Lies: "),p.lesen)),qs))});
+  app.append(stepSec(3,"Leseportionen",el("p",{class:"help"},"Lies pro Portion die angegebenen Stellen und notiere die Antworten auf die Fragen in Stichworten von Hand. Fragen, die du mit ✓ markiert hast, prüfst du nur kurz."),parts));
+  // 4 Übungen
+  const ex=el("div",{class:"panel"});const ed=sub(S.ex,t.id);
+  t.uebungen.forEach((u,i)=>{const det=el("details",null,el("summary",null,"Lösung zeigen"),el("div",{class:"sol"},u.l));
+det.addEventListener("toggle",()=>{if(det.open){ed[i]=true;save()}});ex.append(el("div",{class:"ex"},el("p",null,el("strong",null,"Übung "+(i+1)+": "),u.a),det))});
+  app.append(stepSec(4,"Übungen mit Lösungen",el("p",{class:"help"},"Löse jede Übung zuerst selbst auf Papier. Öffne die Lösung erst danach."),ex));
+  // 5 Lernassistent
+  app.append(stepSec(5,"Etwas ist unklar?",el("div",{class:"panel pad"},
+    el("p",null,"Lies zuerst nochmals nach oder frag jemanden aus der Klasse. Bleibt es unklar, frag den Lernassistenten auf GymiMate. Er kennt die Buchseiten und die Skripte."),
+    el("p",{class:"help"},"Schreib ihm zuerst deine eigene Antwort, z. B.: «Meine Antwort auf Frage "+t.nr+".2 lautet: … Was stimmt, was fehlt? Gib mir nicht die ganze Lösung.»"),
+    el("div",null,gmButton()))));
+  // 6 Produkt
+  const pc=el("input",{type:"checkbox",checked:!!S.produkt[t.id],onchange:e=>{S.produkt[t.id]=e.target.checked;save()}});
+  app.append(stepSec(6,"Dein Produkt",el("div",{class:"panel pad"},el("p",null,"Erstelle zum Thema eine Zusammenfassung, eine Concept-Map oder einen Spick. Daraus wählst du am Schluss das Wichtigste für deinen Spick zum Kurztest aus: eine einzige A4-Seite für alle Themen zusammen."),el("label",{class:"chk"},pc,"Mein Produkt zu Thema "+t.nr+" ist fertig"))));
+  // 7 Lerncheck
+  app.append(stepSec(7,"Lerncheck",el("p",{class:"help"},"Bearbeite den Lerncheck ohne Skript und ohne KI. Nur so zeigt er dir, was du wirklich kannst. Er zählt nicht für die Note."),checkPanel(t)));
+  // 8 Reflexion
+  const ta=el("textarea",{"aria-label":"Reflexion",placeholder:"Wie gut kam ich mit dem geführten Weg zurecht? Brauche ich beim nächsten Thema mehr oder weniger Führung?"});ta.value=S.refl[t.id]||"";ta.addEventListener("input",()=>{S.refl[t.id]=ta.value;save()});
+  app.append(stepSec(8,"Kurz nachdenken",el("div",{class:"panel pad"},ta,el("p",{class:"help"},"Wird automatisch gespeichert."))));
+  const i=THEMEN.indexOf(t);app.append(el("div",{class:"row"},i>0?el("a",{class:"btn",href:"#"+THEMEN[i-1].id},"← Thema "+THEMEN[i-1].nr):null,i<THEMEN.length-1?el("a",{class:"btn",href:"#"+THEMEN[i+1].id},"Thema "+THEMEN[i+1].nr+" →"):el("a",{class:"btn",href:"#start"},"Zur Startseite")));
+}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[a[i],a[k]]=[a[k],a[i]]}return a}
+function stepSec(n,title,...kids){return el("section",{class:"section"},el("div",{class:"step"},el("span",{class:"n"},n),el("h2",null,title)),...kids)}
+
+function checkPanel(t){
+  const box=el("div",{class:"panel"});const form=el("form",{onsubmit:e=>{e.preventDefault();evaluate()}});
+  t.check.forEach((c,i)=>{const fs=el("fieldset",null,el("legend",null,(i+1)+". "+c.q));shuffle(c.o.map((_,j)=>j)).forEach(j=>fs.append(el("label",{class:"opt","data-j":j},el("input",{type:"radio",name:t.id+"-q"+i,value:j}),el("span",null,c.o[j]))));form.append(el("div",{class:"mc"},fs,el("p",{class:"expl",hidden:true},c.e)))});
+  const res=el("div",{class:"result"},el("button",{class:"btn-primary",type:"submit"},"Auswerten"),el("span",{class:"help"},S.check[t.id]?"Bestes Ergebnis bisher: "+S.check[t.id].best+" %":"Noch nicht bearbeitet"));
+  form.append(res);box.append(form);
+  function evaluate(){let right=0,open=0;
+    t.check.forEach((c,i)=>{const sel=form.querySelector('input[name="'+t.id+"-q"+i+'"]:checked');if(!sel)open++;const mc=form.querySelectorAll(".mc")[i];
+      mc.querySelectorAll(".opt").forEach(lab=>{const j=+lab.dataset.j;lab.classList.toggle("right",j===c.r);lab.classList.toggle("wrong",!!sel&&+sel.value===j&&j!==c.r);lab.querySelector("input").disabled=true});
+      mc.querySelector(".expl").hidden=false;if(sel&&+sel.value===c.r)right++});
+    const pct=Math.round(100*right/t.check.length);const prev=S.check[t.id];S.check[t.id]={last:pct,best:Math.max(pct,prev?prev.best:0),d:new Date().toISOString().slice(0,10)};save();
+    const tip=pct>=80?"Sehr gut. Schau dir die falschen Antworten trotzdem nochmals an.":pct>=50?"Ein guter Teil sitzt. Lies die Portionen zu den falschen Antworten nochmals nach.":"Hier fehlt noch einiges. Lies die Portionen nochmals, löse die Übungen und hol dir Hilfe.";
+    res.replaceChildren(el("span",{class:"big"},pct+" %"),el("span",null,right+" von "+t.check.length+" richtig"+(open?" ("+open+" nicht beantwortet)":"")+". "+tip),el("button",{class:"btn",type:"button",onclick:()=>{box.replaceWith(checkPanel(t))}},"Nochmals versuchen"));
+    res.scrollIntoView({behavior:"smooth",block:"center"})}
+  return box}
+
+function renderChecks(){
+  const app=$("app");app.replaceChildren();
+  app.append(el("header",null,el("h1",null,"Lernchecks"),el("p",{class:"lead"},"Die Lernchecks stehen allen offen, auch wenn du klassisch mit dem SOL-Dokument arbeitest. Bearbeite sie ohne Skript und ohne KI. Sie zählen nicht für die Note und sind eine gute Vorbereitung auf den Kurztest.")));
+  THEMEN.forEach(t=>app.append(el("section",{class:"section"},el("div",{class:"row",style:"justify-content:space-between"},el("h2",null,"Thema "+t.nr+": "+t.titel),pillFor(S.check[t.id]?S.check[t.id].best:null)),checkPanel(t))));
+}
+
+function render(){const r=(location.hash.replace(/^#\/?/,"")||"start");const t=THEMEN.find(x=>x.id===r);renderNav(t?t.id:r);if(t)renderTopic(t);else if(r==="checks")renderChecks();else renderStart();}
+window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0);$("app").focus({preventScroll:true})});
+render();
+</script>
+</body>
+</html>
