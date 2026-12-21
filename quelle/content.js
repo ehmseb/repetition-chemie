@@ -31,11 +31,11 @@ const THEMEN = [
         "Ich kann die Dichte aus Masse und Volumen berechnen und die Dichteanomalie des Wassers erklären (K6).",
         "Ich kann Stoffe anhand ihrer Eigenschaften den Stoffklassen Salze, Metalle und flüchtige Stoffe zuordnen (K7)."],
  portionen:[
-  {titel:"Schmelz- und Siedepunkt, Aggregatzustände", lesen:"Buch S. 10–19 und Skript Einstieg, Kap. 2 und 4", fragen:[1,2,3,4,5,6,7,8,9,10]},
+  {titel:"Schmelz- und Siedepunkt, Aggregatzustände", lesen:"Buch S. 13–14 (1.2 Aggregatzustände, 1.3 Schmelz- und Siedetemperatur) und Skript Einstieg, Kap. 2 und 4", fragen:[1,2,3,4,5,6,7,8,9,10]},
   {titel:"Phasendiagramm und Kühlschrank", lesen:"Skript Einstieg, Kap. 4 (Siedepunkt, Wärme und Druck – Phasendiagramm)", fragen:[11,12,13,14,15]},
-  {titel:"Löslichkeit", lesen:"Skript Einstieg, Kap. 5 (Die Stoffeigenschaft der Löslichkeit)", fragen:[16,17,18,19,20]},
-  {titel:"Dichte", lesen:"Skript Einstieg, Kap. 6 (Die Stoffeigenschaft der Dichte)", fragen:[21,22,23,24]},
-  {titel:"Stoffklassen", lesen:"Skript Einstieg, Ende Kap. 6 (Stoffklassen)", fragen:[25]}],
+  {titel:"Löslichkeit", lesen:"Buch S. 15–16 (1.4 Löslichkeit) und Skript Einstieg, Kap. 5 (Die Stoffeigenschaft der Löslichkeit)", fragen:[16,17,18,19,20]},
+  {titel:"Dichte", lesen:"Buch S. 16–18 (1.5 Dichte) und Skript Einstieg, Kap. 6 (Die Stoffeigenschaft der Dichte)", fragen:[21,22,23,24]},
+  {titel:"Stoffklassen", lesen:"Buch S. 18–19 (1.6 Steckbrief, 1.7 Stoffklassen) und Skript Einstieg, Ende Kap. 6", fragen:[25]}],
  uebungen:[
   {a:"Rechne um: 25 °C in K, 77 K in °C, 0 K in °C.", l:"T(K) = θ(°C) + 273. Also 25 °C = 298 K, 77 K = −196 °C, 0 K = −273 °C (absoluter Nullpunkt)."},
   {a:"Nenne die sechs Übergänge zwischen den Aggregatzuständen.", l:"fest → flüssig: Schmelzen; flüssig → fest: Erstarren; flüssig → gasförmig: Verdampfen (Sieden); gasförmig → flüssig: Kondensieren; fest → gasförmig: Sublimieren; gasförmig → fest: Resublimieren."},
