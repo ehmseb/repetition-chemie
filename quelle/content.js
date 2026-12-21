@@ -5,7 +5,8 @@ const THEMEN = [
         "Ich kann mit dem Teilchenmodell Aggregatzustände und ihre Übergänge erklären und zeichnen, dabei Stoff- und Teilchenebene auseinanderhalten und sagen, wo Energie nötig ist oder frei wird (K3)."],
  portionen:[
   {titel:"Der naturwissenschaftliche Erkenntnisweg", lesen:"Skript Einstieg, Kap. 3 (Naturwissenschaftliches Vermutungswissen)", fragen:[1]},
-  {titel:"Das Kugelteilchenmodell", lesen:"Buch S. 36–41 und Skript Einstieg, Kap. 4 (Kugelteilchenmodell)", fragen:[2,3,4,5,6,7,8,9]}],
+  {titel:"Teilchen und ihre Bewegung", lesen:"Buch S. 36–38 (3.1 Stoffe bestehen aus kleinsten Teilchen, 3.2 Die Bewegung der kleinsten Teilchen) und Skript Einstieg, Kap. 4 (Kugelteilchenmodell)", fragen:[2,3,4,9]},
+  {titel:"Aggregatzustände im Teilchenmodell", lesen:"Buch S. 38–40 (3.3 Teilchenmodell und Aggregatzustand), Aufgaben auf S. 41, und Skript Einstieg, Kap. 4", fragen:[5,6,7,8]}],
  uebungen:[
   {a:"Bringe in die richtige Reihenfolge: Hypothese, Beobachtung in der Natur, Experiment mit Beobachtung/Messung, Theorie, Fragestellung, Prognose, Bestätigung oder Widerlegung.",
    l:"Beobachtung in der Natur → Fragestellung → Hypothese → Prognose → Experiment mit Beobachtung/Messung → Bestätigung (Verifikation) oder Widerlegung (Falsifikation) → nach vielen Bestätigungen: Theorie. Eine widerlegte Hypothese wird verworfen oder angepasst."},
@@ -31,7 +32,7 @@ const THEMEN = [
         "Ich kann die Dichte aus Masse und Volumen berechnen und die Dichteanomalie des Wassers erklären (K6).",
         "Ich kann Stoffe anhand ihrer Eigenschaften den Stoffklassen Salze, Metalle und flüchtige Stoffe zuordnen (K7)."],
  portionen:[
-  {titel:"Schmelz- und Siedepunkt, Aggregatzustände", lesen:"Buch S. 13–14 (1.2 Aggregatzustände, 1.3 Schmelz- und Siedetemperatur) und Skript Einstieg, Kap. 2 und 4", fragen:[1,2,3,4,5,6,7,8,9,10]},
+  {titel:"Schmelz- und Siedepunkt, Aggregatzustände", lesen:"Buch S. 13–14 (1.2 Aggregatzustände, 1.3 Schmelz- und Siedetemperatur), Buch S. 39–40 (Schmelz- und Verdampfungswärme, Verdunsten) und Skript Einstieg, Kap. 2 und 4", fragen:[1,2,3,4,5,6,7,8,9,10]},
   {titel:"Phasendiagramm und Kühlschrank", lesen:"Skript Einstieg, Kap. 4 (Siedepunkt, Wärme und Druck – Phasendiagramm)", fragen:[11,12,13,14,15]},
   {titel:"Löslichkeit", lesen:"Buch S. 15–16 (1.4 Löslichkeit) und Skript Einstieg, Kap. 5 (Die Stoffeigenschaft der Löslichkeit)", fragen:[16,17,18,19,20]},
   {titel:"Dichte", lesen:"Buch S. 16–18 (1.5 Dichte) und Skript Einstieg, Kap. 6 (Die Stoffeigenschaft der Dichte)", fragen:[21,22,23,24]},
