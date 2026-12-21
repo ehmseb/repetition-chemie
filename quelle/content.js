@@ -1,12 +1,12 @@
 const THEMEN = [
 {id:"t0", nr:0, titel:"Allgemeines und Teilchenmodell", kurz:"Erkenntnisweg, Teilchenmodell, Aggregatzustände im Modell",
- buch:"Buch S. 36–41", skript:"Skript «Einstieg – Stoffe und ihre Eigenschaften», Kap. 3 und 4",
+ buch:"Buch Kap. 3 (ca. S. 36–41)", skript:"Skript «Einstieg – Stoffe und ihre Eigenschaften», Kap. 3 und 4",
  ziele:["Ich kann den naturwissenschaftlichen Erkenntnisweg an einem Versuch zeigen (K1).",
         "Ich kann mit dem Teilchenmodell Aggregatzustände und ihre Übergänge erklären und zeichnen, dabei Stoff- und Teilchenebene auseinanderhalten und sagen, wo Energie nötig ist oder frei wird (K3)."],
  portionen:[
   {titel:"Der naturwissenschaftliche Erkenntnisweg", lesen:"Skript Einstieg, Kap. 3 (Naturwissenschaftliches Vermutungswissen)", fragen:[1]},
-  {titel:"Teilchen und ihre Bewegung", lesen:"Buch S. 36–38 (3.1 Stoffe bestehen aus kleinsten Teilchen, 3.2 Die Bewegung der kleinsten Teilchen) und Skript Einstieg, Kap. 4 (Kugelteilchenmodell)", fragen:[2,3,4,9]},
-  {titel:"Aggregatzustände im Teilchenmodell", lesen:"Buch S. 38–40 (3.3 Teilchenmodell und Aggregatzustand), Aufgaben auf S. 41, und Skript Einstieg, Kap. 4", fragen:[5,6,7,8]}],
+  {titel:"Teilchen und ihre Bewegung", lesen:"Buch Kap. 3.1 Stoffe bestehen aus kleinsten Teilchen und 3.2 Die Bewegung der kleinsten Teilchen (ca. S. 36–38) sowie Skript Einstieg, Kap. 4 (Kugelteilchenmodell)", fragen:[2,3,4,9]},
+  {titel:"Aggregatzustände im Teilchenmodell", lesen:"Buch Kap. 3.3 Teilchenmodell und Aggregatzustand (ca. S. 38–40), Aufgaben in 3.4, sowie Skript Einstieg, Kap. 4", fragen:[5,6,7,8]}],
  uebungen:[
   {a:"Bringe in die richtige Reihenfolge: Hypothese, Beobachtung in der Natur, Experiment mit Beobachtung/Messung, Theorie, Fragestellung, Prognose, Bestätigung oder Widerlegung.",
    l:"Beobachtung in der Natur → Fragestellung → Hypothese → Prognose → Experiment mit Beobachtung/Messung → Bestätigung (Verifikation) oder Widerlegung (Falsifikation) → nach vielen Bestätigungen: Theorie. Eine widerlegte Hypothese wird verworfen oder angepasst."},
@@ -25,18 +25,18 @@ const THEMEN = [
   {q:"Was geschieht mit einer Hypothese, die durch ein Experiment widerlegt wird?", o:["Sie wird zur Theorie","Sie wird verworfen oder angepasst","Das Experiment wird ignoriert","Sie gilt trotzdem"], r:1, e:"Naturwissenschaftliches Wissen ist Vermutungswissen und wird bei Widerlegung angepasst."}]},
 
 {id:"t1", nr:1, titel:"Aggregatzustände, Schmelz- und Siedepunkt, Löslichkeit, Dichte", kurz:"Stoffeigenschaften messen, Phasendiagramm, Löslichkeit, Dichte, Stoffklassen",
- buch:"Buch S. 10–19 und Teile von S. 36–41", skript:"Skript Einstieg, Kap. 2, 4, 5 und 6",
+ buch:"Buch Kap. 1 (ca. S. 10–19) und Teile von Kap. 3", skript:"Skript Einstieg, Kap. 2, 4, 5 und 6",
  ziele:["Ich kann Stoffe nach qualitativen und quantitativen Eigenschaften beschreiben, Messgrössen mit Grössenzeichen und Einheit angeben und erklären, wie man sie misst (K2).",
         "Ich kann Temperaturen zwischen °C und K umrechnen, ein Phasendiagramm lesen und damit den Einfluss des Drucks erklären (K4).",
         "Ich kann die Löslichkeit eines Stoffes bestimmen und berechnen, Löslichkeitskurven lesen, mit hydrophil und lipophil begründen und erklären, wie man Kristalle züchtet (K5).",
         "Ich kann die Dichte aus Masse und Volumen berechnen und die Dichteanomalie des Wassers erklären (K6).",
         "Ich kann Stoffe anhand ihrer Eigenschaften den Stoffklassen Salze, Metalle und flüchtige Stoffe zuordnen (K7)."],
  portionen:[
-  {titel:"Schmelz- und Siedepunkt, Aggregatzustände", lesen:"Buch S. 13–14 (1.2 Aggregatzustände, 1.3 Schmelz- und Siedetemperatur), Buch S. 39–40 (Schmelz- und Verdampfungswärme, Verdunsten) und Skript Einstieg, Kap. 2 und 4", fragen:[1,2,3,4,5,6,7,8,9,10]},
+  {titel:"Schmelz- und Siedepunkt, Aggregatzustände", lesen:"Buch Kap. 1.2 Aggregatzustände und 1.3 Schmelz- und Siedetemperatur (ca. S. 13–14), Buch Kap. 3.3 Abschnitt Energie und Aggregatzustandsänderungen (ca. S. 39–40) sowie Skript Einstieg, Kap. 2 und 4", fragen:[1,2,3,4,5,6,7,8,9,10]},
   {titel:"Phasendiagramm und Kühlschrank", lesen:"Skript Einstieg, Kap. 4 (Siedepunkt, Wärme und Druck – Phasendiagramm)", fragen:[11,12,13,14,15]},
-  {titel:"Löslichkeit", lesen:"Buch S. 15–16 (1.4 Löslichkeit) und Skript Einstieg, Kap. 5 (Die Stoffeigenschaft der Löslichkeit)", fragen:[16,17,18,19,20]},
-  {titel:"Dichte", lesen:"Buch S. 16–18 (1.5 Dichte) und Skript Einstieg, Kap. 6 (Die Stoffeigenschaft der Dichte)", fragen:[21,22,23,24]},
-  {titel:"Stoffklassen", lesen:"Buch S. 18–19 (1.6 Steckbrief, 1.7 Stoffklassen) und Skript Einstieg, Ende Kap. 6", fragen:[25]}],
+  {titel:"Löslichkeit", lesen:"Buch Kap. 1.4 Löslichkeit (ca. S. 15–16) sowie Skript Einstieg, Kap. 5 (Die Stoffeigenschaft der Löslichkeit)", fragen:[16,17,18,19,20]},
+  {titel:"Dichte", lesen:"Buch Kap. 1.5 Dichte (ca. S. 16–18) sowie Skript Einstieg, Kap. 6 (Die Stoffeigenschaft der Dichte)", fragen:[21,22,23,24]},
+  {titel:"Stoffklassen", lesen:"Buch Kap. 1.6 Steckbrief und 1.7 Stoffklassen (ca. S. 18–19) sowie Skript Einstieg, Ende Kap. 6", fragen:[25]}],
  uebungen:[
   {a:"Rechne um: 25 °C in K, 77 K in °C, 0 K in °C.", l:"T(K) = θ(°C) + 273. Also 25 °C = 298 K, 77 K = −196 °C, 0 K = −273 °C (absoluter Nullpunkt)."},
   {a:"Nenne die sechs Übergänge zwischen den Aggregatzuständen.", l:"fest → flüssig: Schmelzen; flüssig → fest: Erstarren; flüssig → gasförmig: Verdampfen (Sieden); gasförmig → flüssig: Kondensieren; fest → gasförmig: Sublimieren; gasförmig → fest: Resublimieren."},
@@ -56,7 +56,7 @@ const THEMEN = [
   {q:"Welche Eigenschaften passen zu den Salzen?", o:["Tiefe Schmelztemperatur, flüchtig","Glänzend, gut verformbar, leiten Strom als Feststoff","Hart, spröde, hohe Schmelztemperatur","Weich und brennbar"], r:2, e:"Metalle sind glänzend und verformbar, flüchtige Stoffe haben tiefe Schmelz- und Siedetemperaturen."}]},
 
 {id:"t2", nr:2, titel:"Chemische Reaktion, Luft und Verbrennung, Periodensystem", kurz:"Reaktionsschema, Energie, Verbrennung, Aufbau des PSE, Hauptgruppen",
- buch:"Buch S. 44–57 und S. 79–87", skript:"Skript Einstieg, Kap. 8 und 9",
+ buch:"Buch Kap. 4 (ca. S. 44–57) und Kapitel zum Periodensystem (ca. S. 79–87)", skript:"Skript Einstieg, Kap. 8 und 9",
  ziele:["Ich kann physikalische und chemische Vorgänge unterscheiden (K10).",
         "Ich kann ein Reaktionsschema mit Edukten und Produkten notieren, Synthese und Analyse unterscheiden und an einer Formel Element und Verbindung erkennen (K11).",
         "Ich kann ein Energiediagramm einer exothermen oder endothermen Reaktion zeichnen und die Aktivierungsenergie darin zeigen (K12).",
@@ -64,9 +64,9 @@ const THEMEN = [
         "Ich kann eine Verbrennung als Reaktion mit Sauerstoff beschreiben (K14).",
         "Ich kann am PSE Gruppen, Perioden, Ordnungszahl und Atommasse ablesen und Eigenschaften der Hauptgruppen vorhersagen (K15, K16)."],
  portionen:[
-  {titel:"Chemische Reaktion und Energie", lesen:"Buch S. 44–48 (4.1 Stoffe wandeln sich um, 4.2 Element und Verbindung, 4.3 Teilchenmodell, 4.4 Energie) und Skript Einstieg, Kap. 8 (Chemische Reaktion)", fragen:[1,2,3,4,5,6,7,8,9,10,11]},
-  {titel:"Luft und Verbrennung", lesen:"Buch S. 48–54 (Exkurse Luft, Sauerstoff und Verbrennung; Wasser und Wasserstoff) und Skript Einstieg, Kap. 8 (Verbrennungen, Brandklassen)", fragen:[12,13,14,15,16,17]},
-  {titel:"Aufbau des Periodensystems", lesen:"Buch S. 79–87 und Skript Einstieg, Kap. 9 (Das Periodensystem der Elemente)", fragen:[18,19,20,21,22,23,24,25]},
+  {titel:"Chemische Reaktion und Energie", lesen:"Buch Kap. 4.1 bis 4.4 (Stoffe wandeln sich um, Element und Verbindung, Teilchenmodell, Energie; ca. S. 44–48) sowie Skript Einstieg, Kap. 8 (Chemische Reaktion)", fragen:[1,2,3,4,5,6,7,8,9,10,11]},
+  {titel:"Luft und Verbrennung", lesen:"Buch Kap. 4, Exkurse Luft, Sauerstoff und Verbrennung sowie Wasser und Wasserstoff (ca. S. 48–54), dazu Skript Einstieg, Kap. 8 (Verbrennungen, Brandklassen)", fragen:[12,13,14,15,16,17]},
+  {titel:"Aufbau des Periodensystems", lesen:"Buch, Kapitel zum Periodensystem (ca. S. 79–87) und Skript Einstieg, Kap. 9 (Das Periodensystem der Elemente)", fragen:[18,19,20,21,22,23,24,25]},
   {titel:"Hauptgruppen: Alkalimetalle, Erdalkalimetalle, Halogene, Edelgase", lesen:"Skript Einstieg, Kap. 9", fragen:[26,27,28,29,30,31]}],
  uebungen:[
   {a:"Element oder Verbindung? O₂, H₂O, Fe, NaCl, S₈, CO₂", l:"Elemente: O₂, Fe, S₈ (nur eine Atomsorte). Verbindungen: H₂O, NaCl, CO₂ (mehrere Atomsorten)."},
@@ -87,7 +87,7 @@ const THEMEN = [
   {q:"Wie heissen die Salze aus einem Metall und einem Element der 7. Hauptgruppe?", o:["Oxide","Sulfide","Halogenide","Hydroxide"], r:2, e:"Die 7. Hauptgruppe sind die Halogene, also Halogenide, z. B. Natriumchlorid."}]},
 
 {id:"t3", nr:3, titel:"Stöchiometrie", kurz:"Grundgesetze, Gasgesetze, Atommassen, Reaktionsgleichungen, Stoffmenge",
- buch:"Buch S. 59–78", skript:"Skript «Stöchiometrie und Formelsprache», Kap. 2 bis 7",
+ buch:"Buch Kap. 5 Quantitative Beziehungen (ca. S. 60–78)", skript:"Skript «Stöchiometrie und Formelsprache», Kap. 2 bis 7",
  ziele:["Ich kann die Grundgesetze chemischer Reaktionen (Lavoisier, Proust, Dalton) auf Stoff- und Teilchenebene erklären (K62).",
         "Ich kann relative und absolute Atommassen unterscheiden, u in g umrechnen und erklären, wie ein Massenspektrometer Atommassen sichtbar macht (K63).",
         "Ich kann Reaktionsgleichungen aufstellen und ausgleichen (K19).",
@@ -95,11 +95,11 @@ const THEMEN = [
         "Ich kann zwischen Masse, Stoffmenge, Teilchenzahl und Gasvolumen umrechnen und damit Reaktionen berechnen (K21, K22).",
         "Ich kann die Gasgesetze und den Satz von Avogadro auf Teilchenebene erklären (K23)."],
  portionen:[
-  {titel:"Grundgesetze und Daltons Atommodell", lesen:"Skript Stöchiometrie, Kap. 2 (Gesetzmässigkeiten chemischer Reaktionen)", fragen:[1,2,3,4]},
-  {titel:"Gasgesetze und Satz von Avogadro", lesen:"Skript Stöchiometrie, Kap. 3", fragen:[5,6,7]},
-  {titel:"Relative und absolute Atommassen", lesen:"Skript Stöchiometrie, Kap. 3 und 4 (Grösse und absolute Masse von Atomen)", fragen:[8,9,10,11]},
-  {titel:"Zählen durch Wiegen, Formeln und Reaktionsgleichungen", lesen:"Skript Stöchiometrie, Kap. 5 (Zählen durch Wiegen)", fragen:[12,13,14,15]},
-  {titel:"Stoffmenge, Molmasse und Molvolumen", lesen:"Skript Stöchiometrie, Kap. 6 und 7", fragen:[16,17,18]}],
+  {titel:"Grundgesetze und Daltons Atommodell", lesen:"Buch Kap. 5.1 bis 5.3 (Erhaltung der Masse, konstante Massenverhältnisse, Atome und ihre Massen) und Skript Stöchiometrie, Kap. 2 (Gesetzmässigkeiten chemischer Reaktionen)", fragen:[1,2,3,4]},
+  {titel:"Gasgesetze und Satz von Avogadro", lesen:"Skript Stöchiometrie, Kap. 3 (die Gasgesetze stehen nur hier ausführlich) und Buch Kap. 5.8 und 5.9 (Gay-Lussac, Satz von Avogadro)", fragen:[5,6,7]},
+  {titel:"Relative und absolute Atommassen", lesen:"Buch Kap. 5.3 Atome und ihre Massen und Skript Stöchiometrie, Kap. 3 und 4 (Grösse und absolute Masse von Atomen)", fragen:[8,9,10,11]},
+  {titel:"Zählen durch Wiegen, Formeln und Reaktionsgleichungen", lesen:"Buch Kap. 5.4 Chemische Formeln und 5.5 Aufstellen einer Reaktionsgleichung und Skript Stöchiometrie, Kap. 5 (Zählen durch Wiegen)", fragen:[12,13,14,15]},
+  {titel:"Stoffmenge, Molmasse und Molvolumen", lesen:"Buch Kap. 5.6, 5.7 und 5.10 (Stoffmenge, Massenberechnung, molares Volumen) und Skript Stöchiometrie, Kap. 6 und 7. Achtung: Wir rechnen mit 24 L/mol, das Buch oft mit 22,4 L/mol (bei 0 °C).", fragen:[16,17,18]}],
  uebungen:[
   {a:"Gleiche aus: Al + S → Al₂S₃ · H₂ + O₂ → H₂O · CH₄ + O₂ → CO₂ + H₂O", l:"2 Al + 3 S → Al₂S₃ · 2 H₂ + O₂ → 2 H₂O · CH₄ + 2 O₂ → CO₂ + 2 H₂O"},
   {a:"Berechne die Molmassen von H₂O, CO₂ und NaCl (H 1, C 12, O 16, Na 23, Cl 35,5).", l:"M(H₂O) = 2 · 1 + 16 = 18 g/mol. M(CO₂) = 12 + 2 · 16 = 44 g/mol. M(NaCl) = 23 + 35,5 = 58,5 g/mol."},
@@ -120,13 +120,13 @@ const THEMEN = [
   {q:"Wie schwer ist ein Wasserstoffatom ungefähr?", o:["1 g","1 u, also rund 1,66 · 10⁻²⁴ g","6,02 · 10²³ g","18 u"], r:1, e:"1 u ist ungefähr die Masse eines Protons bzw. eines Wasserstoffatoms."}]},
 
 {id:"t4", nr:4, titel:"Atombau, Schalenmodell und Aufbau des PSE", kurz:"Atommodelle, Atomkern, Isotope, Ionen, Schalenmodell, Blöcke",
- buch:"Buch S. 87–104", skript:"Skript Einstieg, Schlussteil (Elektron, Thomson, Rutherford) und Leitprogramm «Atombau, Schalenmodell und das PSE»",
+ buch:"Buch, Kapitel zum Atombau (ca. S. 87–104)", skript:"Skript Einstieg, Schlussteil (Elektron, Thomson, Rutherford) und Leitprogramm «Atombau, Schalenmodell und das PSE»",
  ziele:["Ich kann den Aufbau eines Atoms aus Protonen, Neutronen und Elektronen beschreiben, Isotope mit Nukleonenzahl schreiben und erklären, warum Atommassen nicht ganzzahlig sind (K17).",
         "Ich kann die Atommodelle von Dalton, Thomson und Rutherford vergleichen und mit dem Streuversuch begründen, warum ein Atom einen winzigen, positiven Kern hat (K61).",
         "Ich kann mit dem Schalenmodell die Elektronenverteilung eines Hauptgruppenelements angeben und die Valenzelektronen aus dem PSE ablesen (K24).",
         "Ich kann mit der Edelgasregel die Ladung von Ionen vorhersagen (K26)."],
  portionen:[
-  {titel:"Das Atom und die Atommodelle", lesen:"Buch S. 87–104 und Skript Einstieg, Schlussteil (Das Elektron, Rosinenkuchenmodell, Streuversuch)", fragen:[1,2,3,4,5]},
+  {titel:"Das Atom und die Atommodelle", lesen:"Buch, Kapitel zum Atombau (ca. S. 87–104) und Skript Einstieg, Schlussteil (Das Elektron, Rosinenkuchenmodell, Streuversuch)", fragen:[1,2,3,4,5]},
   {titel:"Atomkern und Isotope", lesen:"Skript Einstieg, Schlussteil (Atomkern), Leitprogramm Atombau (Vorbereitende Überlegungen)", fragen:[6,7,8,9,10,11]},
   {titel:"Ionen, Wertigkeit und Edelgasregel", lesen:"Leitprogramm Atombau, Abschnitt «Kochsalz»", fragen:[12,13,14,15]},
   {titel:"Schalenmodell und Aufbau des PSE", lesen:"Leitprogramm Atombau, Abschnitt «Das Schalenmodell und der Aufbau des PSE»", fragen:[16,17,18,19,20,21,22]}],
