@@ -276,7 +276,7 @@ function toast(t){const x=$("toast");x.textContent=t;x.hidden=false;clearTimeout
 const sub=(o,k)=>(o[k]=o[k]||{});
 function stats(t){const qs=FRAGEN[t.nr].length;const b=S.blitz[t.id]||{};const ok=Object.values(b).filter(v=>v==="ok").length;const marked=Object.keys(b).length;const d=S.done[t.id]||{};const done=t.portionen.filter((_,i)=>d[i]).length;const c=S.check[t.id];return{qs,ok,marked,done,parts:t.portionen.length,best:c?c.best:null,last:c?c.last:null}}
 function pillFor(p){if(p==null)return el("span",{class:"pill",text:"Lerncheck offen"});return el("span",{class:"pill "+(p>=80?"yes":"mid"),text:"Lerncheck "+p+" %"})}
-function gmButton(){return GYMIMATE_URL?el("a",{class:"btn-primary",href:GYMIMATE_URL,target:"_blank",rel:"noopener"},"Lernassistent auf GymiMate öffnen"):el("a",{class:"btn-primary","aria-disabled":"true",href:"#"},"Lernassistent (Link folgt)")}
+function gmButton(){return GYMIMATE_URL?el("a",{class:"btn-primary",href:GYMIMATE_URL,target:"_blank",rel:"noopener"},"Silas auf GymiMate öffnen"):el("a",{class:"btn-primary","aria-disabled":"true",href:"#"},"Lernassistent (Link folgt)")}
 
 function renderNav(route){const n=$("nav");n.replaceChildren(el("a",{class:"btn-ghost",href:"#start","aria-current":route==="start"?"page":false},"Start"),...THEMEN.map(t=>el("a",{class:"btn-ghost",href:"#"+t.id,"aria-current":route===t.id?"page":false},"Thema "+t.nr)),el("a",{class:"btn-ghost",href:"#checks","aria-current":route==="checks"?"page":false},"Lernchecks"))}
 
@@ -341,7 +341,7 @@ det.addEventListener("toggle",()=>{if(det.open){ed[i]=true;save()}});ex.append(e
   app.append(stepSec(4,"Übungen mit Lösungen",el("p",{class:"help"},"Löse jede Übung zuerst selbst auf Papier. Öffne die Lösung erst danach."),ex));
   // 5 Lernassistent
   app.append(stepSec(5,"Etwas ist unklar?",el("div",{class:"panel pad"},
-    el("p",null,"Lies zuerst nochmals nach oder frag jemanden aus der Klasse. Bleibt es unklar, frag den Lernassistenten auf GymiMate. Er kennt die Buchseiten und die Skripte."),
+    el("p",null,"Lies zuerst nochmals nach oder frag jemanden aus der Klasse. Bleibt es unklar, frag Silas, den Lernassistenten auf GymiMate. Er kennt die Buchseiten und die Skripte."),
     el("p",{class:"help"},"Schreib ihm zuerst deine eigene Antwort, z. B.: «Meine Antwort auf Frage "+t.nr+".2 lautet: … Was stimmt, was fehlt? Gib mir nicht die ganze Lösung.»"),
     el("div",null,gmButton()))));
   // 6 Produkt
